@@ -1,0 +1,253 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo 'no install needed'",
+  "buildCommand": "node scripts/build-vercel.mjs",
+  "outputDirectory": "vercel-out",
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "Vary": "Accept"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(.*)\\.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      },
+      "continue": true
+    },
+    {
+      "src": "/(.*)\\.txt",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8"
+      },
+      "continue": true
+    },
+    {
+      "src": "/",
+      "headers": {
+        "Link": "</agent-readability.json>; rel=\"describedby\"; type=\"application/json\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+      },
+      "continue": true
+    },
+    {
+      "src": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/index.md"
+    },
+    {
+      "src": "/about/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/about.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/building/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/building.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/building/whats-this-in-kannada/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/building/whats-this-in-kannada.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/connect/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/connect.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/contact/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/contact.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/privacy/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/privacy.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/work/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/work.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/work/agent-ready-docs/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/work/agent-ready-docs.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/work/leading-the-platform/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/work/leading-the-platform.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/work/visa-acceptance-platform/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/work/visa-acceptance-platform.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/writing/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/writing.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/writing/building-this-site-in-the-ai-era/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/writing/building-this-site-in-the-ai-era.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "/writing/buying-back-time-with-ai-agents/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/writing/buying-back-time-with-ai-agents.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "status": 404,
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      },
+      "dest": "/404.md"
+    },
+    {
+      "src": "/(.*)",
+      "status": 404,
+      "dest": "/404.html"
+    }
+  ]
+}

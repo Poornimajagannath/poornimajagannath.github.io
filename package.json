@@ -8,9 +8,10 @@
   "scripts": {
     "dev": "blume dev",
     "build": "blume build",
-    "test": "node --test ./test/site-invariants.test.mjs",
+    "test": "node --test ./test/site-invariants.test.mjs ./test/vercel-build.test.mjs",
     "lint:private": "node scripts/lint-private.mjs",
     "preview": "blume preview",
+    "build:vercel": "node scripts/build-vercel.mjs",
     "publish:site": "node scripts/publish-site.mjs",
     "posthog:inject": "node scripts/inject-posthog.mjs",
     "posthog:config": "node scripts/apply-posthog-config.mjs",

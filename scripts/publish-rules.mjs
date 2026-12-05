@@ -24,6 +24,8 @@ export const preserve = new Set([
   "node_modules",
   "dist",
   "README.md",
+  "vercel.json",
+  "vercel-out",
 ]);
 
 export function readWhenToUse(root) {
