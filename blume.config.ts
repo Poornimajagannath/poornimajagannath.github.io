@@ -53,6 +53,10 @@ export default defineConfig({
         { name: "Lora", weight: 500 },
         { name: "Lora", weight: 400 },
       ],
+      // Homepage card headline. The painted H1 stays the name alone.
+      titles: {
+        "/": "Poornima Jagannath, developer experience",
+      },
     },
     sitemap: true,
     robots: true,

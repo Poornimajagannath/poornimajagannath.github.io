@@ -2,6 +2,39 @@
 
 > Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP). Selected work, essays, and small things built outside work.
 
+# About
+Source: https://poornimajagannath.github.io/about
+
+I am Poornima Jagannath. I lead developer experience for Visa Acceptance Platform (VAP).
+
+I work on the APIs, SDKs, docs, and agent tools that help a developer or an AI agent get to a first successful test payment. I also lead the PM team that owns that path. I care about clear writing, good systems, and developer trust.
+
+Most of my day job happens inside a team. This site publishes the pieces I can show.
+
+## Selected work
+
+- [A first successful test payment](/work/visa-acceptance-platform). The path developers, partners, and AI agents take on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
+- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [docs-evals](https://github.com/Poornimajagannath/docs-evals) and [code-verifier](https://github.com/Poornimajagannath/code-verifier).
+- [Leading the platform work](/work/leading-the-platform). How I lead the PM team on this path. Status: ongoing.
+
+## Public pieces
+
+- [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A public video series I hosted on payments and the developer center.
+- [docs-evals](https://github.com/Poornimajagannath/docs-evals). A public tool that tests whether generated docs can answer a question and complete a task.
+- [code-verifier](https://github.com/Poornimajagannath/code-verifier). A public demo that scans and sandboxes AI-generated code before anyone relies on it.
+
+## Outside work
+
+I write essays on developer experience, AI agents, building in the margins, and the small systems that make room for real life. [Read the essays](/writing).
+
+I also build small things that are not professional case studies. [What's This in Kannada?](/building/whats-this-in-kannada) is an iOS app I am still building for my daughter. It is not released yet. [Blocks for Samaya](https://poornimajagannath.github.io/blocks-for-samaya/) and [Ane's mangoes](https://poornimajagannath.github.io/anes-mangoes/) are small shipped family projects. [See the building notes](/building).
+
+## This site
+
+[Contact](/contact) is how to reach me. LinkedIn is the public link. [Privacy](/privacy) says what a visit on this static site involves. [Say hello](/connect) is the short version of the same links.
+
+---
+
 # Building
 Source: https://poornimajagannath.github.io/building
 
@@ -61,6 +94,63 @@ I lead developer experience for Visa Acceptance Platform (VAP).
 - [See selected work](/work)
 - [Read the essays](/writing)
 - [Open the LinkedIn QR page](/linkedin-qr.html)
+- [About](/about)
+- [Contact](/contact)
+- [Privacy](/privacy)
+
+---
+
+# Contact
+Source: https://poornimajagannath.github.io/contact
+
+LinkedIn is the easiest place to reach me.
+
+This site has no contact form. It does not list a phone number or a street address. The public way to write to me is LinkedIn.
+
+[Open LinkedIn](https://www.linkedin.com/in/poornima-j/)
+
+[Open the LinkedIn QR page](/linkedin-qr.html)
+
+I lead developer experience for Visa Acceptance Platform (VAP). A useful note is about the public work on this site: the path to a first successful test payment, docs a person or an agent can follow, the essays, or the small things I build outside work.
+
+Most of my day job happens inside a team, so I only publish what is public-safe. The notes worth writing about are the ones already on this site.
+
+- [A first successful test payment](/work/visa-acceptance-platform)
+- [Docs a person or an agent can follow](/work/agent-ready-docs)
+- [Leading the platform work](/work/leading-the-platform)
+- [Essays](/writing)
+- [Building](/building)
+
+The same hello, in shorter form, is on [Say hello](/connect). The short bio is on [About](/about). How a visit is handled is on [Privacy](/privacy). GitHub profile for the public tools: [github.com/Poornimajagannath](https://github.com/Poornimajagannath).
+
+---
+
+# Privacy
+Source: https://poornimajagannath.github.io/privacy
+
+This is my personal site. The pages are static files: selected work, essays, small projects, and how to reach me. There is no account to create and no contact form to fill in.
+
+I do not ask you for a name, an email address, a phone number, or a street address. I do not publish a phone number, a home address, or a date of birth here.
+
+## Hosting
+
+GitHub Pages hosts the files. I do not run a separate server for these pages. GitHub may keep its usual request logs for the host. That logging belongs to GitHub.
+
+## Visits
+
+Each page loads [PostHog](https://posthog.com) from `us.i.posthog.com`. I use it to see which pages people open and whether a page was helpful. On work, writing, and other article pages, the "Was this page helpful?" buttons send a yes or a no. The script can also record a click and how long a visit lasts. It does not ask you to sign in.
+
+A public summary of those visits is on the [stats page](/stats). You can block third-party scripts in your browser if you do not want this measurement.
+
+## Links that leave the site
+
+Some links go to LinkedIn, GitHub, and YouTube. Those sites have their own privacy practices. I do not control them. The LinkedIn link is the public way to reach me: [poornima-j on LinkedIn](https://www.linkedin.com/in/poornima-j/).
+
+## What I do with this
+
+I use the visit counts to see what is read. I do not sell visitor information, and I do not pass a list of readers to anyone else.
+
+Questions about this page can go through LinkedIn, the same way as any other note. [Contact](/contact) has that link. [About](/about) is the short bio.
 
 ---
 
