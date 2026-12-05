@@ -8,6 +8,8 @@
   "scripts": {
     "dev": "blume dev",
     "build": "blume build",
+    "test": "node --test ./test/site-invariants.test.mjs",
+    "lint:private": "node scripts/lint-private.mjs",
     "preview": "blume preview",
     "publish:site": "node scripts/publish-site.mjs",
     "posthog:inject": "node scripts/inject-posthog.mjs",
