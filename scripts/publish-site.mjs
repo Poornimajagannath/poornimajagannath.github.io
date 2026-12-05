@@ -10,9 +10,10 @@ import {
   cpSync,
   existsSync,
   mkdirSync,
+  readFileSync,
   readdirSync,
   rmSync,
-  statSync,
+  writeFileSync,
 } from "node:fs";
 import { join, resolve } from "node:path";
 
@@ -50,6 +51,49 @@ if (build.status !== 0) {
 if (!existsSync(dist)) {
   console.error("dist/ missing after blume build");
   process.exit(1);
+}
+
+// Blume regenerates llms.txt from the page tree. Insert the when-to-use
+// section under the opening summary so the next publish keeps it.
+const whenToUse = readFileSync(
+  join(root, "scripts", "llms-when-to-use.md"),
+  "utf8",
+).trim();
+for (const name of ["llms.txt", "index.md", "index.mdx"]) {
+  const file = join(dist, name);
+  if (!existsSync(file)) continue;
+  const text = readFileSync(file, "utf8");
+  if (text.includes("## When to reach out")) continue;
+  const marker = "\n\n## ";
+  const idx = text.indexOf(marker);
+  const next =
+    idx === -1
+      ? `${text.trim()}\n\n${whenToUse}\n`
+      : `${text.slice(0, idx)}\n\n${whenToUse}${text.slice(idx)}`;
+  writeFileSync(file, next.endsWith("\n") ? next : `${next}\n`);
+}
+
+// The homepage identity tags are authored in pages/index.astro and land in
+// <main>. Move them into <head> so a scanner reading the head still sees them.
+const homeFile = join(dist, "index.html");
+if (existsSync(homeFile)) {
+  let html = readFileSync(homeFile, "utf8");
+  const hoisted = [];
+  html = html.replace(/<meta\b[^>]*\bname="keywords"[^>]*>/g, (tag) => {
+    hoisted.push(tag);
+    return "";
+  });
+  html = html.replace(
+    /<script\b[^>]*\btype="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g,
+    (tag) => {
+      hoisted.push(tag);
+      return "";
+    },
+  );
+  if (hoisted.length > 0 && html.includes("</head>")) {
+    html = html.replace("</head>", `${hoisted.join("")}</head>`);
+    writeFileSync(homeFile, html);
+  }
 }
 
 for (const name of readdirSync(root)) {

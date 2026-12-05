@@ -12,3 +12,6 @@ I lead developer experience for Visa Acceptance Platform (VAP).
 - [See selected work](/work)
 - [Read the essays](/writing)
 - [Open the LinkedIn QR page](/linkedin-qr.html)
+- [About](/about)
+- [Contact](/contact)
+- [Privacy](/privacy)

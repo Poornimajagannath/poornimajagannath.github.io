@@ -543,3 +543,28 @@ header[data-blume-header] {
     display: none !important;
   }
 }
+
+.home-legal {
+  width: min(1100px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: 4px 0 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+.home-legal a {
+  color: var(--calm-muted);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.home-legal a:hover {
+  color: var(--calm-ink);
+  text-underline-offset: 3px;
+  text-decoration: underline;
+}
+.home-legal a:focus-visible {
+  outline: 3px solid var(--calm-blue-strong);
+  outline-offset: 3px;
+  border-radius: 4px;
+}

@@ -1,0 +1,141 @@
+---
+import PageLayout from "blume/components/layout/PageLayout.astro";
+import data from "blume:data";
+
+const description =
+  "This address is not a page on Poornima Jagannath's site. Go home, or open llms.txt for the page list.";
+---
+
+<PageLayout
+  site={{ title: data.config.title, description: data.config.description }}
+  logo={data.config.logo}
+  banner={data.config.banner}
+  analytics={data.config.analytics}
+  navigation={data.navigation}
+  favicon={data.config.favicon}
+  fontCssVars={data.fontCssVars}
+  themeMode={data.config.theme.mode}
+  searchEnabled={data.config.search.enabled}
+  siteUrl={data.config.site}
+  ogEnabled={false}
+  page={{
+    title: "Page not found",
+    description,
+    route: "/404",
+  }}
+  noindex={true}
+>
+  <div class="miss">
+    <div class="miss__card">
+      <p class="miss__code">404</p>
+      <h1>This page is not on the site</h1>
+      <p>
+        The address may be mistyped, or the page may have moved. The rest of
+        Poornima Jagannath's site is still here: selected work, essays, and the
+        short notes on building.
+      </p>
+      <div class="miss__actions">
+        <a class="miss__btn miss__btn--primary" href="/">Back to home</a>
+        <a class="miss__btn" href="/llms.txt">Open llms.txt</a>
+      </div>
+      <p class="miss__note">
+        llms.txt is the page list, written so a person or an agent can see what
+        is published. <a href="/contact">Contact</a> is LinkedIn, the public way
+        to reach her.
+      </p>
+    </div>
+  </div>
+</PageLayout>
+
+<style is:global>
+  body:has(.miss) {
+    background:
+      radial-gradient(ellipse 90% 55% at 8% -5%, color-mix(in srgb, var(--calm-glow-pink) 85%, transparent), transparent 58%),
+      radial-gradient(ellipse 80% 50% at 92% 8%, color-mix(in srgb, var(--calm-glow-blue) 80%, transparent), transparent 55%),
+      var(--calm-cream, #fffaf2) !important;
+  }
+  :root[data-theme="dark"] body:has(.miss) {
+    background:
+      radial-gradient(ellipse 90% 55% at 8% -5%, color-mix(in srgb, var(--calm-glow-pink) 28%, transparent), transparent 58%),
+      radial-gradient(ellipse 80% 50% at 92% 8%, color-mix(in srgb, var(--calm-glow-blue) 24%, transparent), transparent 55%),
+      var(--blume-background, #0e141d) !important;
+  }
+  body:has(.miss) .bg-background {
+    background-color: transparent !important;
+    background-image: none;
+  }
+  .miss {
+    min-height: calc(100dvh - 4rem);
+    display: grid;
+    place-items: center;
+    padding: 48px 20px 72px;
+  }
+  .miss__card {
+    width: min(40rem, 100%);
+    border: 1px solid var(--calm-panel-border, #ffffffd9);
+    background: color-mix(in srgb, var(--calm-panel, #ffffffd1) 92%, transparent);
+    box-shadow: var(--calm-shadow, 0 24px 80px #43567829);
+    border-radius: 28px;
+    padding: clamp(28px, 5vw, 44px);
+    backdrop-filter: blur(16px);
+  }
+  .miss__code {
+    margin: 0 0 8px;
+    color: var(--calm-muted, #5a667a);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 750;
+  }
+  .miss h1 {
+    margin: 0 0 12px;
+    color: var(--calm-ink, #172033);
+    font-family: var(--blume-font-display), ui-serif, Georgia, serif;
+    font-weight: 520;
+    letter-spacing: -0.04em;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    line-height: 1.15;
+  }
+  .miss p {
+    margin: 0;
+    color: var(--calm-muted, #5a667a);
+    font-size: 1.05rem;
+    line-height: 1.55;
+  }
+  .miss__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+  }
+  .miss__btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 16px;
+    border-radius: 999px;
+    border: 1px solid var(--calm-btn-border, #17203324);
+    background: var(--calm-btn-bg, #ffffffb8);
+    color: var(--calm-btn-fg, #172033);
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+  }
+  .miss__btn--primary {
+    background: var(--calm-btn-primary-bg, #172033);
+    color: var(--calm-btn-primary-fg, #fff);
+    border-color: var(--calm-btn-primary-bg, #172033);
+  }
+  .miss__btn:focus-visible {
+    outline: 3px solid var(--calm-blue-strong, #3f8fd9);
+    outline-offset: 3px;
+  }
+  .miss__note {
+    margin-top: 18px !important;
+    font-size: 0.98rem !important;
+  }
+  .miss__note a {
+    color: var(--calm-ink, #172033);
+    font-weight: 650;
+  }
+</style>

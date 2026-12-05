@@ -7,6 +7,36 @@ const { config } = data;
 const description =
   config.description ??
   "Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP). Selected work, essays, and small things built outside work.";
+const pageTitle = "Poornima Jagannath, developer experience";
+
+const personJson = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Poornima Jagannath",
+  url: "https://poornimajagannath.github.io",
+  jobTitle: "Leads developer experience for Visa Acceptance Platform (VAP)",
+  description,
+  keywords: [
+    "developer experience",
+    "Visa Acceptance Platform",
+    "APIs",
+    "SDKs",
+    "docs",
+    "agent tools",
+  ],
+  knowsAbout: [
+    "developer experience",
+    "Visa Acceptance Platform",
+    "APIs",
+    "SDKs",
+    "docs",
+    "agent tools",
+  ],
+  sameAs: [
+    "https://www.linkedin.com/in/poornima-j/",
+    "https://github.com/Poornimajagannath",
+  ],
+}).replaceAll("<", "\\u003c");
 ---
 
 <PageLayout
@@ -22,11 +52,16 @@ const description =
   siteUrl={config.site}
   ogEnabled={config.og.enabled}
   page={{
-    title: config.title,
+    title: pageTitle,
     description,
     route: "/",
   }}
 >
+  <meta
+    name="keywords"
+    content="developer experience, Visa Acceptance Platform, APIs, SDKs, docs, agent tools"
+  />
+  <script is:inline type="application/ld+json" set:html={personJson} />
   <link rel="stylesheet" href="/assets/frost-p.css?v=11" />
   <div class="home">
     <div class="home-rail">
@@ -671,6 +706,11 @@ const description =
         setActiveNote(`0`);
       });
     </script>
+    <p class="home-legal">
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+    </p>
   </div>
 
   <script is:inline type="module">
