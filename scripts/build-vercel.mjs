@@ -104,6 +104,10 @@ export function collectSitePaths(outDir) {
     paths.add(`/${rel}`);
     const page = rel.match(/^(.*)\/index\.(html|md)$/);
     if (page) paths.add(page[1] ? `/${page[1]}` : "/");
+    // 404.html and linkedin-qr.html are also visited without the extension.
+    if (rel.endsWith(".html") && rel !== "index.html" && !rel.endsWith("/index.html")) {
+      paths.add(`/${rel.slice(0, -".html".length)}`);
+    }
   }
   return paths;
 }

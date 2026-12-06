@@ -89,7 +89,10 @@ test("other github.io projects stay on github.io", () => {
   assert.ok(next.includes(`${DEFAULT_SITE_URL}/about`));
   assert.ok(next.includes(`${GITHUB_PAGES_URL}/tiny-cards-yn1lv2/today.html`));
   assert.equal(isSitePath("/projects", sitePaths), true);
+  assert.equal(isSitePath("/404", sitePaths), true);
   assert.equal(isSitePath("/tiny-cards-yn1lv2/today.html", sitePaths), false);
+  assert.ok(!readFileSync(join(outDir, "404.html"), "utf8").includes(`${GITHUB_PAGES_URL}/404`));
+  assert.ok(readFileSync(join(outDir, "404.html"), "utf8").includes(`${DEFAULT_SITE_URL}/404`));
 });
 
 function walkOut(dir, files = []) {
