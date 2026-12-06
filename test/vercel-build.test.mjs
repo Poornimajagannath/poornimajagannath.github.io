@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { existsSync, mkdtempSync, readFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
@@ -9,6 +9,9 @@ import {
   GITHUB_PAGES_URL,
   MARKDOWN_ACCEPT,
   buildVercelSite,
+  collectSitePaths,
+  isSitePath,
+  rewriteSiteUrls,
 } from "../scripts/build-vercel.mjs";
 
 const root = join(import.meta.dirname, "..");
@@ -46,10 +49,151 @@ test("every page has a Markdown route, and the 404 pair exists", () => {
 
 test("Vercel copy points at the Vercel address and holds no private data", () => {
   const llms = readFileSync(join(outDir, "llms.txt"), "utf8");
-  assert.ok(llms.includes(DEFAULT_SITE_URL));
+  assert.ok(llms.includes(`${DEFAULT_SITE_URL}/projects`));
+  assert.ok(!llms.includes(`${GITHUB_PAGES_URL}/projects`));
   assert.ok(!llms.includes(GITHUB_PAGES_URL));
   for (const name of ["llms.txt", "index.md", "404.md", "about.md", "contact.md"]) {
     const text = readFileSync(join(outDir, name), "utf8");
     assert.deepEqual(findPrivateData(text), [], `${name} has private data`);
   }
+});
+
+const OTHER_PROJECTS = [
+  `${GITHUB_PAGES_URL}/tiny-cards-yn1lv2/today.html`,
+  `${GITHUB_PAGES_URL}/tiny-cards-yn1lv2/blocks.html`,
+  `${GITHUB_PAGES_URL}/shlokas-for-samaya/`,
+  `${GITHUB_PAGES_URL}/anes-mangoes/`,
+  `${GITHUB_PAGES_URL}/blocks-for-samaya/`,
+];
+
+test("other github.io projects stay on github.io", () => {
+  const pages = [
+    readFileSync(join(outDir, "index.html"), "utf8"),
+    readFileSync(join(outDir, "projects.md"), "utf8"),
+    readFileSync(join(outDir, "building.md"), "utf8"),
+    readFileSync(join(outDir, "llms-full.txt"), "utf8"),
+  ].join("\n");
+  for (const url of OTHER_PROJECTS) {
+    assert.ok(pages.includes(url), `${url} was rewritten or dropped`);
+    const rewritten = url.replace(GITHUB_PAGES_URL, DEFAULT_SITE_URL);
+    assert.ok(!pages.includes(rewritten), `${rewritten} should stay on github.io`);
+  }
+  const sitePaths = collectSitePaths(outDir);
+  const sample = [
+    `${GITHUB_PAGES_URL}/projects`,
+    `${GITHUB_PAGES_URL}/about`,
+    `${GITHUB_PAGES_URL}/tiny-cards-yn1lv2/today.html`,
+  ].join(" ");
+  const next = rewriteSiteUrls(sample, sitePaths);
+  assert.ok(next.includes(`${DEFAULT_SITE_URL}/projects`));
+  assert.ok(next.includes(`${DEFAULT_SITE_URL}/about`));
+  assert.ok(next.includes(`${GITHUB_PAGES_URL}/tiny-cards-yn1lv2/today.html`));
+  assert.equal(isSitePath("/projects", sitePaths), true);
+  assert.equal(isSitePath("/tiny-cards-yn1lv2/today.html", sitePaths), false);
+});
+
+function walkOut(dir, files = []) {
+  for (const name of readdirSync(dir)) {
+    const full = join(dir, name);
+    if (statSync(full).isDirectory()) walkOut(full, files);
+    else files.push(full);
+  }
+  return files;
+}
+
+function outputHas(pathname) {
+  const path = pathname.split(/[?#]/)[0].replace(/\/+$/, "") || "/";
+  if (path === "/") return existsSync(join(outDir, "index.html"));
+  const rel = path.replace(/^\//, "");
+  return (
+    existsSync(join(outDir, rel)) ||
+    existsSync(join(outDir, rel, "index.html")) ||
+    existsSync(join(outDir, `${rel}.html`))
+  );
+}
+
+function linksIn(text) {
+  const found = new Set();
+  for (const match of text.matchAll(/https?:\/\/[^\s)"'<>]+/g)) {
+    found.add(match[0].replace(/[.,]+$/, ""));
+  }
+  for (const match of text.matchAll(/\b(?:href|src)=["'](\/[^"'#\s]*)/g)) {
+    if (match[1] && match[1] !== "/") found.add(match[1]);
+  }
+  return found;
+}
+
+test("built Vercel links do not 404 and project links stay put", async () => {
+  const textExt = new Set([".html", ".md", ".txt", ".xml", ".json", ".svg"]);
+  const links = new Set();
+  for (const file of walkOut(outDir)) {
+    if (!textExt.has(file.slice(file.lastIndexOf(".")))) continue;
+    const text = readFileSync(file, "utf8");
+    for (const link of linksIn(text)) links.add(link);
+  }
+
+  const missing = [];
+  const external = [];
+  for (const link of links) {
+    let host = "";
+    let path = link;
+    if (link.startsWith("http")) {
+      let url;
+      try {
+        url = new URL(link);
+      } catch {
+        continue;
+      }
+      host = url.host;
+      path = `${url.pathname}${url.search}`;
+    }
+    const onThisCopy =
+      !link.startsWith("http") ||
+      host === "poornimajagannath.vercel.app" ||
+      (host === "poornimajagannath.github.io" && isSitePath(path, collectSitePaths(outDir)));
+    if (onThisCopy) {
+      if (!outputHas(path)) missing.push(link);
+      if (host === "poornimajagannath.github.io") {
+        missing.push(`${link} should have been rewritten to the Vercel host`);
+      }
+    } else if (!link.includes("{") && !link.includes("}")) {
+      const bareOrigin =
+        link.startsWith("http") &&
+        (path === "/" || path === "") &&
+        host !== "poornimajagannath.github.io" &&
+        host !== "poornimajagannath.vercel.app";
+      if (!bareOrigin) external.push(link);
+    }
+  }
+  assert.deepEqual(missing, [], missing.join("\n"));
+
+  for (const url of OTHER_PROJECTS) {
+    assert.ok(external.includes(url) || [...links].some((link) => link.startsWith(url.replace(/\/$/, ""))), url);
+    assert.ok(!outputHas(new URL(url).pathname), `${url} is not a page of this site`);
+  }
+
+  const statuses = await Promise.all(
+    [...new Set(external)].map(async (url) => {
+      let status = 0;
+      let error = "";
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try {
+          const response = await fetch(url, { method: "GET", redirect: "follow" });
+          status = response.status;
+          error = "";
+          await response.arrayBuffer();
+          break;
+        } catch (err) {
+          error = err instanceof Error ? err.message : String(err);
+        }
+      }
+      return { url, status, error };
+    }),
+  );
+  const notFound = statuses.filter((item) => item.status === 404 || item.status === 410 || item.error);
+  assert.deepEqual(
+    notFound,
+    [],
+    notFound.map((item) => `${item.url} ${item.status || item.error}`).join("\n"),
+  );
 });
