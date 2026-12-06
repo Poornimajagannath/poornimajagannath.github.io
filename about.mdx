@@ -27,6 +27,8 @@ I write essays on developer experience, AI agents, building in the margins, and 
 
 I also build small things that are not professional case studies. [What's This in Kannada?](/building/whats-this-in-kannada) is an iOS app I am still building for my daughter. It is not released yet. [Blocks for Samaya](https://poornimajagannath.github.io/blocks-for-samaya/) and [Ane's mangoes](https://poornimajagannath.github.io/anes-mangoes/) are small shipped family projects. [See the building notes](/building).
 
+The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
+
 ## This site
 
 [Contact](/contact) is how to reach me. LinkedIn is the public link. [Privacy](/privacy) says what a visit on this static site involves. [Say hello](/connect) is the short version of the same links.

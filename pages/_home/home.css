@@ -310,10 +310,16 @@ header[data-blume-header] {
   border-radius: 4px;
 }
 
+.quiet-link-list__static {
+  display: block;
+  padding: 20px 4px;
+}
+
 #selected-work,
 #writing,
 #experience,
 #public-work,
+#projects,
 #bookshelf {
   scroll-margin-top: 5.5rem;
 }
@@ -382,6 +388,7 @@ header[data-blume-header] {
 .home-section--experience,
 .home-section--selected,
 .home-section--public-work,
+.home-section--projects,
 .home-section--bookshelf,
 .home-section--writing {
   position: relative;
@@ -390,6 +397,7 @@ header[data-blume-header] {
 .home-section--experience .home-rail,
 .home-section--selected .home-rail,
 .home-section--public-work .home-rail,
+.home-section--projects .home-rail,
 .home-section--writing .home-rail {
   border-radius: 28px;
   padding: 8px 0;

@@ -147,6 +147,66 @@ test("the visual theme stays cream, blush, sky, Lora, and navy pills", () => {
   assert.equal(read("assets/frost-p.css"), read("public/assets/frost-p.css"));
 });
 
+test("the homepage has a projects section for the family pages", () => {
+  const blurbs = [
+    "I made a page of short play cards for my daughter. Each day it shows a new set, including numbers, letters, feelings, and Kannada.",
+    "I made a counting page for my daughter. It shows a number, the Kannada word, and a tower of blocks she can tap, and a later screen where groups of blocks join.",
+    "I made a page of short Sanskrit verses for my daughter, written in English letters. It has a Play Amma's voice button, and the page says the recording is not there yet.",
+    "I made a small counting game for my daughter. She picks a friend and counts things into a basket.",
+    "I use an AI agent to make a printable one-page newspaper every weekday morning for the kitchen table. The day's family schedule is at the top, with a cute weather strip, a family column, and a news column of real, checked, kid-friendly stories about science, space, animals, sports, and local fun, and it skips crime, war, politics, and scary health news, and it never makes up facts.",
+    "I use an AI helper for a calm bedtime with my daughter. It gives a gentle, soothing bedtime routine and story script, and it adjusts when the day ran late.",
+    "I make picture-book stories for my daughter with AI, and each story has matching illustrations.",
+  ];
+  const home = read("pages/index.astro");
+  const start = home.indexOf('id="projects"');
+  const end = home.indexOf('id="writing"');
+  assert.ok(start > 0 && end > start, "projects section should sit before the essays");
+  const section = home.slice(start, end).replace(/\s+/g, " ");
+  const order = [
+    "learning-cards",
+    "number-blocks",
+    "shlokas",
+    "mango-game",
+    "newspaper",
+    "bedtime",
+    "storybooks",
+  ];
+  let at = 0;
+  for (const id of order) {
+    const next = section.indexOf(`data-project="${id}"`, at);
+    assert.ok(next > at, `${id} is missing or out of order`);
+    at = next;
+  }
+  for (const blurb of blurbs) assert.ok(section.includes(blurb), blurb);
+  for (const url of [
+    "https://poornimajagannath.github.io/tiny-cards-yn1lv2/today.html",
+    "https://poornimajagannath.github.io/tiny-cards-yn1lv2/blocks.html",
+    "https://poornimajagannath.github.io/shlokas-for-samaya/",
+    "https://poornimajagannath.github.io/anes-mangoes/",
+  ]) {
+    assert.ok(section.includes(url), url);
+  }
+  assert.equal(section.match(/target="_blank"/g).length, 4);
+  for (const id of ["newspaper", "bedtime", "storybooks"]) {
+    const item = section.slice(
+      section.indexOf(`data-project="${id}"`),
+      section.indexOf("</li>", section.indexOf(`data-project="${id}"`)),
+    );
+    assert.equal(item.includes("<a "), false, `${id} should stay text-only`);
+  }
+  assert.doesNotMatch(section, /Samaya|Ane's|Ane’s|\bAne\b|Grok|Firstmate|Tradbot|Deadline Keeper|\bVAC\b|VAP/);
+  const notes = read("content/projects/index.mdx").replace(/\s+/g, " ");
+  for (const blurb of blurbs) assert.ok(notes.includes(blurb), `projects page missing: ${blurb}`);
+  assert.match(read("pages/index.astro"), /"learning cards"/);
+  assert.match(read("pages/index.astro"), /"picture books"/);
+  assert.match(read("scripts/llms-when-to-use.md"), /\[Projects\]\(https:\/\/poornimajagannath\.github\.io\/projects\)/);
+  const published = ["index.html", "llms.txt", "llms-full.txt", "projects.md", "index.md"].map(read).join("\n");
+  assert.match(published, /id="projects"/);
+  assert.match(published, /Daily learning cards/);
+  assert.match(published, /Illustrated storybooks/);
+  assert.match(read("llms.txt"), /## When to reach out \/ when to use this/);
+});
+
 test("about, contact, and privacy stay linked from home and the 404", () => {
   const home = read("pages/index.astro");
   assert.match(home, /href="\/about"/);
