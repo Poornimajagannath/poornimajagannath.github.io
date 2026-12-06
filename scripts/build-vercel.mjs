@@ -3,7 +3,8 @@
  * Builds the Vercel copy of the site into vercel-out/ and writes vercel.json.
  *
  * - Copies the already-built static site (the repo root) and leaves out source files.
- * - Points absolute site URLs at the Vercel address (override with SITE_URL).
+ * - Points absolute URLs for pages of this site at the Vercel address
+ *   (override with SITE_URL). Links to other github.io projects stay put.
  * - Writes 404.md, the Markdown version of the "page not found" page.
  * - Writes vercel.json with routes so that Accept: text/markdown gets the .md
  *   version of each page, and unknown paths return a 404 in Markdown or HTML.
@@ -81,6 +82,57 @@ function frontmatterTitle(text) {
   const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   const t = m && m[1].match(/^title:\s*(.+)$/m);
   return t ? t[1].replace(/^["']|["']$/g, "").trim() : null;
+}
+
+function normalizePath(pathname) {
+  let path = pathname || "/";
+  try {
+    path = decodeURIComponent(path);
+  } catch {
+    // Keep the raw path when it is not valid encoding.
+  }
+  if (!path.startsWith("/")) path = `/${path}`;
+  if (path.length > 1 && path.endsWith("/")) path = path.slice(0, -1);
+  return path;
+}
+
+/** Paths that exist in the built copy, as page routes and as files. */
+export function collectSitePaths(outDir) {
+  const paths = new Set(["/"]);
+  for (const file of walk(outDir)) {
+    const rel = relative(outDir, file).split("\\").join("/");
+    paths.add(`/${rel}`);
+    const page = rel.match(/^(.*)\/index\.(html|md)$/);
+    if (page) paths.add(page[1] ? `/${page[1]}` : "/");
+    // 404.html and linkedin-qr.html are also visited without the extension.
+    if (rel.endsWith(".html") && rel !== "index.html" && !rel.endsWith("/index.html")) {
+      paths.add(`/${rel.slice(0, -".html".length)}`);
+    }
+  }
+  return paths;
+}
+
+export function isSitePath(pathname, sitePaths) {
+  const path = normalizePath(pathname.split(/[?#]/)[0]);
+  return path === "/" || sitePaths.has(path);
+}
+
+/**
+ * Rewrite github.io URLs that point at a page or file in this copy.
+ * A github.io path that is not in the copy (another project on the same
+ * host) is left alone.
+ */
+export function rewriteSiteUrls(text, sitePaths, siteUrl = DEFAULT_SITE_URL) {
+  const origin = GITHUB_PAGES_URL.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp(`${origin}(/[^\\s)\\]"'<>]*)?`, "g");
+  return text.replace(re, (match) => {
+    const rest = match.slice(GITHUB_PAGES_URL.length);
+    const path = rest.split(/[?#]/)[0];
+    if (path === "" || path === "/" || isSitePath(path, sitePaths)) {
+      return siteUrl + rest;
+    }
+    return match;
+  });
 }
 
 /** Page routes (like "/work/agent-ready-docs") that have a .md file next to them. */
@@ -187,12 +239,14 @@ export function buildVercelSite({
     cpSync(join(root, name), join(outDir, name), { recursive: true });
   }
 
-  // Point absolute site URLs at the Vercel address.
+  // Point this site's absolute URLs at the Vercel address. Other projects
+  // that share the github.io host are separate sites and stay there.
+  const sitePaths = collectSitePaths(outDir);
   for (const file of walk(outDir)) {
     if (!TEXT_EXT.has(extname(file))) continue;
     const text = readFileSync(file, "utf8");
     if (!text.includes(GITHUB_PAGES_URL)) continue;
-    writeFileSync(file, text.split(GITHUB_PAGES_URL).join(siteUrl));
+    writeFileSync(file, rewriteSiteUrls(text, sitePaths, siteUrl));
   }
 
   writeFileSync(join(outDir, "404.md"), build404Markdown(outDir, siteUrl));
