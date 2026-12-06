@@ -215,13 +215,15 @@ header[data-blume-header] {
 }
 
 .quiet-link-list__link,
+.quiet-link-list__static,
 .essay-index__link,
 .bookshelf-notes__item {
   padding-inline: 0 !important;
   box-sizing: border-box;
 }
 
-.quiet-link-list__link {
+.quiet-link-list__link,
+.quiet-link-list__static {
   padding-block: 20px !important;
 }
 
@@ -312,7 +314,6 @@ header[data-blume-header] {
 
 .quiet-link-list__static {
   display: block;
-  padding: 20px 4px;
 }
 
 #selected-work,

@@ -19,7 +19,7 @@ I made a counting page for my daughter. It shows a number, the Kannada word, and
 
 ## Shlokas
 
-I made a page of short Sanskrit verses for my daughter, written in English letters. It has a Play Amma's voice button, and the page says the recording is not there yet.
+I made a page of short Sanskrit verses for my daughter, written in English letters, with a button to play them in my voice.
 
 [Open the page](https://poornimajagannath.github.io/shlokas-for-samaya/)
 
