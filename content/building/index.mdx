@@ -3,7 +3,7 @@ title: Building
 description: Small things I build outside work. Family projects that have shipped, and an iOS app that is not released yet. These are not professional case studies.
 ---
 
-These are small things I make outside work. They are not professional case studies.
+These are small things I make outside work. They are not professional case studies. The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
 
 ## Not released yet
 

@@ -29,6 +29,8 @@ I write essays on developer experience, AI agents, building in the margins, and 
 
 I also build small things that are not professional case studies. [What's This in Kannada?](/building/whats-this-in-kannada) is an iOS app I am still building for my daughter. It is not released yet. [Blocks for Samaya](https://poornimajagannath.github.io/blocks-for-samaya/) and [Ane's mangoes](https://poornimajagannath.github.io/anes-mangoes/) are small shipped family projects. [See the building notes](/building).
 
+The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
+
 ## This site
 
 [Contact](/contact) is how to reach me. LinkedIn is the public link. [Privacy](/privacy) says what a visit on this static site involves. [Say hello](/connect) is the short version of the same links.
@@ -38,7 +40,7 @@ I also build small things that are not professional case studies. [What's This i
 # Building
 Source: https://poornimajagannath.github.io/building
 
-These are small things I make outside work. They are not professional case studies.
+These are small things I make outside work. They are not professional case studies. The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
 
 ## Not released yet
 
@@ -151,6 +153,49 @@ Some links go to LinkedIn, GitHub, and YouTube. Those sites have their own priva
 I use the visit counts to see what is read. I do not sell visitor information, and I do not pass a list of readers to anyone else.
 
 Questions about this page can go through LinkedIn, the same way as any other note. [Contact](/contact) has that link. [About](/about) is the short bio.
+
+---
+
+# Projects
+Source: https://poornimajagannath.github.io/projects
+
+These are things I built with AI agents for my family and for my daughter.
+
+## Daily learning cards
+
+I made a page of short play cards for my daughter. Each day it shows a new set, including numbers, letters, feelings, and Kannada.
+
+[Open the page](https://poornimajagannath.github.io/tiny-cards-yn1lv2/today.html)
+
+## Number blocks
+
+I made a counting page for my daughter. It shows a number, the Kannada word, and a tower of blocks she can tap, and a later screen where groups of blocks join.
+
+[Open the page](https://poornimajagannath.github.io/tiny-cards-yn1lv2/blocks.html)
+
+## Shlokas
+
+I made a page of short Sanskrit verses for my daughter, written in English letters, with a button to play them in my voice.
+
+[Open the page](https://poornimajagannath.github.io/shlokas-for-samaya/)
+
+## Mango game
+
+I made a small counting game for my daughter. She picks a friend and counts things into a basket.
+
+[Open the page](https://poornimajagannath.github.io/anes-mangoes/)
+
+## Kitchen-table newspaper
+
+I use an AI agent to make a printable one-page newspaper every weekday morning for the kitchen table. The day's family schedule is at the top, with a cute weather strip, a family column, and a news column of real, checked, kid-friendly stories about science, space, animals, sports, and local fun, and it skips crime, war, politics, and scary health news, and it never makes up facts.
+
+## Bedtime stories
+
+I use an AI helper for a calm bedtime with my daughter. It gives a gentle, soothing bedtime routine and story script, and it adjusts when the day ran late.
+
+## Illustrated storybooks
+
+I make picture-book stories for my daughter with AI, and each story has matching illustrations.
 
 ---
 

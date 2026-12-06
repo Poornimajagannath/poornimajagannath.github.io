@@ -129,6 +129,20 @@
       }
     },
     {
+      "src": "/projects/?",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(^|.*[,\\s])text/markdown(\\s*;.*|\\s*,.*|\\s*)$"
+        }
+      ],
+      "dest": "/projects.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
       "src": "/work/?",
       "has": [
         {
