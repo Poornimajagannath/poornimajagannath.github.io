@@ -49,7 +49,7 @@ Short bio: [About](https://poornimajagannath.github.io/about). How a visit is ha
 
 - [Selected work](https://poornimajagannath.github.io/work): Public-safe notes on the developer experience work I lead for Visa Acceptance Platform (VAP).
 - [A first successful test payment](https://poornimajagannath.github.io/work/visa-acceptance-platform): I lead the path to a first successful test payment on Visa Acceptance Platform (VAP).
-- [Docs a person or an agent can follow](https://poornimajagannath.github.io/work/agent-ready-docs): Public tools that check whether docs and generated code can actually be followed.
+- [Docs a person or an agent can follow](https://poornimajagannath.github.io/work/agent-ready-docs): How to tell whether a guide helps a person or an agent finish a task.
 - [Leading the platform work](https://poornimajagannath.github.io/work/leading-the-platform): I lead the PM team for developer experience on Visa Acceptance Platform (VAP), a high-trust payment platform.
 
 ## Writing
