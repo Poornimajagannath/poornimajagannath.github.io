@@ -14,13 +14,12 @@ Most of my day job happens inside a team. This site publishes the pieces I can s
 ## Selected work
 
 - [A first successful test payment](/work/visa-acceptance-platform). The path developers, partners, and AI agents take on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [docs-evals](https://github.com/Poornimajagannath/docs-evals) and [code-verifier](https://github.com/Poornimajagannath/code-verifier).
+- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [code-verifier](https://github.com/Poornimajagannath/code-verifier).
 - [Leading the platform work](/work/leading-the-platform). How I lead the PM team on this path. Status: ongoing.
 
 ## Public pieces
 
 - [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A public video series I hosted on payments and the developer center.
-- [docs-evals](https://github.com/Poornimajagannath/docs-evals). A public tool that tests whether generated docs can answer a question and complete a task.
 - [code-verifier](https://github.com/Poornimajagannath/code-verifier). A public demo that scans and sandboxes AI-generated code before anyone relies on it.
 
 ## Outside work
@@ -205,7 +204,7 @@ Source: https://poornimajagannath.github.io/work
 Most of my day job happens inside a team, so I only publish what is public-safe. These are the pieces I can show.
 
 - [A first successful test payment](/work/visa-acceptance-platform). I lead the path developers, partners, and AI agents take to a first successful test payment on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). I lead the direction for guides a person or an agent can finish. The public proof is docs-evals and code-verifier.
+- [Docs a person or an agent can follow](/work/agent-ready-docs). I lead the direction for guides a person or an agent can finish. The public proof is code-verifier.
 - [Leading the platform work](/work/leading-the-platform). I lead the PM team for developer experience on Visa Acceptance Platform (VAP), a high-trust payment platform. Status: ongoing.
 
 ---
@@ -217,9 +216,9 @@ A doc can pass a link check and still fail when someone tries to finish a real i
 
 I lead the product direction for this on Visa Acceptance Platform (VAP). The check I care about is simple. Can a person, or an agent, follow the guide and finish the task?
 
-The company launch is not on this page. What I can show are two public tools.
+The company launch is not on this page. I use an evaluation prototype and share a separate public tool.
 
-[docs-evals](https://github.com/Poornimajagannath/docs-evals) tests whether generated docs can answer a question and complete a task.
+An evaluation prototype tests whether generated docs can answer a question and complete a task.
 
 [code-verifier](https://github.com/Poornimajagannath/code-verifier) scans and sandboxes AI-generated code before anyone relies on it.
 
