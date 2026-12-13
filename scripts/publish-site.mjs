@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import {renderPortfolio} from "./portfolio.mjs";
 /**
  * Build with Blume, then sync dist/ into the repo root for GitHub Pages
  * (user site served from the branch root).
@@ -56,6 +57,7 @@ if (existsSync(homeFile)) {
   if (next !== html) writeFileSync(homeFile, next);
 }
 
+renderPortfolio(dist);
 for (const name of readdirSync(root)) {
   if (preserve.has(name)) continue;
   // Keep dotfiles that are intentional site markers if present in dist later

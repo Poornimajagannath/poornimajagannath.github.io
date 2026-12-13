@@ -132,7 +132,14 @@ test("built Vercel links do not 404 and project links stay put", async () => {
   for (const file of walkOut(outDir)) {
     if (!textExt.has(file.slice(file.lastIndexOf(".")))) continue;
     const text = readFileSync(file, "utf8");
-    for (const link of linksIn(text)) links.add(link);
+    const isSitemap = file === join(outDir, "sitemap.xml");
+    const identity = /<link rel="canonical"[^>]*>|<meta property="og:url"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g;
+    const content = isSitemap ? "" : text.replace(identity, "");
+    for (const link of linksIn(text)) {
+      if (link.startsWith(GITHUB_PAGES_URL) && !linksIn(content).has(link)) {
+        assert.ok(outputHas(new URL(link).pathname), link);
+      } else links.add(link);
+    }
   }
 
   const missing = [];
@@ -199,4 +206,15 @@ test("built Vercel links do not 404 and project links stay put", async () => {
     [],
     notFound.map((item) => `${item.url} ${item.status || item.error}`).join("\n"),
   );
+});
+
+test("Vercel keeps the GitHub Pages canonical and author on every portfolio page", () => {
+  const sitemap = readFileSync(join(outDir, "sitemap.xml"), "utf8");
+  assert.ok(sitemap.includes(GITHUB_PAGES_URL + "/writing/"));
+  for (const [,url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const html = readFileSync(join(outDir,new URL(url).pathname,"index.html"),"utf8");
+    assert.ok(html.includes('<link rel="canonical" href="' + url + '">'), url);
+    assert.ok(html.includes(GITHUB_PAGES_URL + "/#poornima"), url);
+    assert.ok(html.includes("/assets/rose-arch.webp") || html.includes("/assets/reading.css"),url);
+  }
 });

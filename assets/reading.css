@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fff5f6;color:#301620;font:18px/1.72 Arial,sans-serif}
+header{background:#ffb8cb url(rose-arch.webp) center 60%/cover;min-height:185px;padding-bottom:30px}
+nav,[data-blume-page-feedback],[data-feedback-actions],button{display:flex;align-items:center;gap:14px}
+nav{gap:30px;font:15px Arial,sans-serif}
+header nav{padding:24px 3.5%}
+.mark{margin-right:auto;font:italic 40px/.9 Georgia;letter-spacing:-.12em}
+a{color:#84254d;text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px}
+header a,h2 a{color:inherit;text-decoration:none}
+header a:hover,h2 a:hover{text-decoration:underline}
+.linkedin,button{border:1px solid #33182885;border-radius:40px;padding:11px 18px;background:#fff5;color:inherit}
+header div,main,footer{width:min(88%,730px);margin:auto}
+header div{padding-top:24px;font-size:15px}
+header div a{background:#fff5f6e8;padding:9px 16px;border-radius:32px}
+main{padding:48px 0}
+h1,h2,h3{line-height:1.08;text-wrap:balance;font-weight:400;letter-spacing:-.04em}
+h1{font:italic clamp(44px,6.2vw,80px)/1 Georgia,serif;margin:0 0 22px}
+h1+p{font:22px/1.45 Georgia,serif;color:#79344f;border-bottom:1px solid #dfc3cb;padding-bottom:32px;margin-bottom:32px}
+h2{font-size:34px;margin:44px 0 16px}
+h3{font:30px Georgia;margin:0}
+li{margin-bottom:16px}ul,ol{padding-left:22px}li::marker{color:#a53566}
+pre{overflow:auto}img{max-width:100%;height:auto}
+[data-blume-page-feedback]{flex-wrap:wrap;margin-top:52px;font-size:15px}
+button{cursor:pointer;gap:6px}button:hover{background:#ffdeea}.hidden,[hidden]{display:none}
+footer{padding:42px 0 64px;border-top:1px solid #dfc3cb;font-size:16px}
+footer nav{flex-wrap:wrap;margin-top:24px}
+@media(max-width:640px){nav{gap:12px;font-size:13px}header nav{padding:20px 5%}.linkedin{padding:9px}.mark{font-size:32px}body{font-size:17px}header{min-height:160px}main{padding:32px 0}h1+p{font-size:20px}}

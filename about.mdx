@@ -12,13 +12,12 @@ Most of my day job happens inside a team. This site publishes the pieces I can s
 ## Selected work
 
 - [A first successful test payment](/work/visa-acceptance-platform). The path developers, partners, and AI agents take on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [docs-evals](https://github.com/Poornimajagannath/docs-evals) and [code-verifier](https://github.com/Poornimajagannath/code-verifier).
+- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [code-verifier](https://github.com/Poornimajagannath/code-verifier).
 - [Leading the platform work](/work/leading-the-platform). How I lead the PM team on this path. Status: ongoing.
 
 ## Public pieces
 
 - [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A public video series I hosted on payments and the developer center.
-- [docs-evals](https://github.com/Poornimajagannath/docs-evals). A public tool that tests whether generated docs can answer a question and complete a task.
 - [code-verifier](https://github.com/Poornimajagannath/code-verifier). A public demo that scans and sandboxes AI-generated code before anyone relies on it.
 
 ## Outside work

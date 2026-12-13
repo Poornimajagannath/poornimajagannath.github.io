@@ -214,6 +214,10 @@ Source: https://poornimajagannath.github.io/work/agent-ready-docs
 
 A doc can pass a link check and still fail when someone tries to finish a real integration. The same thing happens when a coding agent tries to follow it.
 
+## How do you test documentation for AI agents?
+
+Give a person and an AI agent the same task using only the guide. Check whether each can choose the right input, complete the request and recognize success without guessing. For example, a fictional checkout guide that asks for an amount of $12.50 needs to specify whether the API expects 12.50 dollars or 1250 cents.
+
 Start with a real task and give someone only the guide. Watch where they get stuck, what they have to guess, and whether they can tell when they succeeded. Those gaps tell you what to fix.
 
 [code-verifier](https://github.com/Poornimajagannath/code-verifier) scans and sandboxes AI-generated code before anyone relies on it.
@@ -224,6 +228,10 @@ Start with a real task and give someone only the guide. Watch where they get stu
 Source: https://poornimajagannath.github.io/work/leading-the-platform
 
 Visa Acceptance Platform (VAP) is a high-trust payment platform. People and agents integrate with it when the next step is clear.
+
+## How do I prioritize developer experience work?
+
+I ask the product managers I lead to identify the step where a developer gets stuck. Then we define what the developer should be able to do after our change. For a sandbox guide, that could mean recognizing a successful test response without asking for help.
 
 I lead the PM team for developer experience on that platform. I set the direction with them. We decide what to take on, what to leave alone, and how to write the path so someone else can follow it. The work is shared. I do not treat a team result as my own solo work.
 
@@ -239,6 +247,10 @@ Status: ongoing. This is how the work is led, not a single launch.
 Source: https://poornimajagannath.github.io/work/visa-acceptance-platform
 
 Developers, partners, and AI agents need the same thing at the start. They need a first successful test payment.
+
+## What counts as a first successful test payment?
+
+A developer can choose an SDK, configure sandbox credentials, send a test request and confirm the expected result in the response. I look at the transitions between these steps. A working code sample still leaves a gap if the developer cannot tell which credentials it needs.
 
 That path was too slow and too hard to follow. A person has to find the right API, pick an SDK, set up a sandbox, and make a call that works. An agent has to do the same thing from the docs.
 

@@ -85,7 +85,7 @@ test("publish moves homepage identity tags into head", () => {
 test("committed homepage keeps Person data in head and out of private fields", () => {
   const html = read("index.html");
   const head = html.slice(0, html.indexOf("</head>"));
-  assert.match(head, /<title>Poornima Jagannath, developer experience<\/title>/);
+  assert.match(head, /<title>Poornima Jagannath \| Product Leadership in Developer Experience and Payments<\/title>/);
   const match = head.match(
     /<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/,
   );
@@ -97,7 +97,7 @@ test("committed homepage keeps Person data in head and out of private fields", (
   assert.equal(person.address, undefined);
   assert.equal(person.birthDate, undefined);
   assert.ok(person.sameAs.includes("https://www.linkedin.com/in/poornima-j/"));
-  assert.match(read("pages/index.astro"), /<h1[^>]*>Poornima Jagannath<\/h1>/);
+  assert.match(read("pages/index.astro"), /<h1[^>]*><em>Poornima<\/em> Jagannath<\/h1>/);
 });
 
 test("publish keeps source, tests, and the PostHog notes", () => {
@@ -143,7 +143,7 @@ test("the visual theme stays cream, blush, sky, Lora, and navy pills", () => {
   assert.match(missing, /border-radius:\s*999px/);
   assert.match(missing, /backdrop-filter:\s*blur\(16px\)/);
   assert.match(missing, /#172033/);
-  assert.match(read("pages/index.astro"), /soft-hero--frost/);
+  assert.match(read("pages/index.astro"), /id="lab"/);
   assert.equal(read("assets/frost-p.css"), read("public/assets/frost-p.css"));
 });
 
@@ -197,8 +197,8 @@ test("the homepage has a projects section for the family pages", () => {
   assert.doesNotMatch(section, /Samaya|Ane's|Ane’s|\bAne\b|Grok|Firstmate|Tradbot|Deadline Keeper|\bVAC\b|VAP/);
   const notes = read("content/projects/index.mdx").replace(/\s+/g, " ");
   for (const blurb of blurbs) assert.ok(notes.includes(blurb), `projects page missing: ${blurb}`);
-  assert.match(read("pages/index.astro"), /"learning cards"/);
-  assert.match(read("pages/index.astro"), /"picture books"/);
+  assert.match(home, /Daily learning cards/);
+  assert.match(home, /Illustrated storybooks/);
   assert.match(read("scripts/llms-when-to-use.md"), /\[Projects\]\(https:\/\/poornimajagannath\.github\.io\/projects\)/);
   const published = ["index.html", "llms.txt", "llms-full.txt", "projects.md", "index.md"].map(read).join("\n");
   assert.match(published, /id="projects"/);
