@@ -63,3 +63,11 @@ PostHog is wired natively in `blume.config.ts` (`analytics.posthog`).
 After `npm run publish:site`, production HTML includes the PostHog snippet automatically — you usually do **not** need `npm run posthog:inject`.
 
 Keep `/stats`, `/scripts`, and `/posthog` in the published repo.
+
+## Portfolio Effectiveness
+
+Run `node scripts/create-posthog-dashboard.mjs --portfolio` with a project-scoped PostHog personal key in POSTHOG_PERSONAL_API_KEY (dashboard:write, insight:write, project:read). The existing dashboard and email subscription stay intact. Save the returned dashboard URL. The separate effectiveness-meta.json guards against repeated local creation. If an API request fails midway, check PostHog for a partial dashboard before retrying.
+
+The funnel counts visits to Home, Work, a case study and an outbound LinkedIn click in order within seven days. Readers can skip steps. The LinkedIn clicks insight includes those paths. Article depth measures viewport position, not comprehension. Count qualified conversations separately. Do not put prospect names in analytics.
+
+The public /stats report also needs the POSTHOG_PERSONAL_API_KEY Actions secret with web_analytics:read and query:read. Never commit personal keys. The public project token is write-only. Treat old snapshots as historical.

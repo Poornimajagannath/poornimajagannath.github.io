@@ -1,18 +1,22 @@
 ---
-title: Leading the platform work
-description: I lead the PM team for developer experience on Visa Acceptance Platform (VAP), a high-trust payment platform.
+title: Leading a platform product team
+description: When a partner gets stuck between two products, both roadmaps can look healthy.
 ---
 
-Visa Acceptance Platform (VAP) is a high-trust payment platform. People and agents integrate with it when the next step is clear.
+## Choosing what to own
 
-## How do I prioritize developer experience work?
+I lead PMs working across developer tools, APIs and authentication. An integration can touch all three before a developer has anything to show for it. A question that looks like a documentation request might actually be a missing product decision.
 
-I ask the product managers I lead to identify the step where a developer gets stuck. Then we define what the developer should be able to do after our change. For a sandbox guide, that could mean recognizing a successful test response without asking for help.
+Consider a developer who can run a sample but cannot get it working in their own app. We could write another tutorial, change how credentials are issued or improve the error message. Choosing too early commits three teams to three different versions of the problem.
 
-I lead the PM team for developer experience on that platform. I set the direction with them. We decide what to take on, what to leave alone, and how to write the path so someone else can follow it. The work is shared. I do not treat a team result as my own solo work.
+## The questions I ask
 
-Three things matter to me here. Clear writing. Good systems. Developer trust.
+1. **What did the developer try?** I want to see the step they took and what came back.
+2. **Where should the fix live?** If every guide needs the same warning, the product may be the better place to fix it.
+3. **What can we leave alone?** Choosing a smaller intervention lets us see whether our diagnosis was right.
 
-Two pieces of that work are written up separately. [A first successful test payment](/work/visa-acceptance-platform) is the path. [Docs a person or an agent can follow](/work/agent-ready-docs) is how I check that a guide can be followed.
+## How I share the work
 
-Status: ongoing. This is how the work is led, not a single launch.
+I set the direction and the standards for customer discovery, reporting and escalation. The PM closest to the problem needs room to make the call. My job is to help resolve competing priorities and make it clear who owns the next step.
+
+[See how this plays out in developer onboarding](/work/visa-acceptance-platform/)

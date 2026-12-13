@@ -1,10 +1,16 @@
 ---
 title: Selected work
-description: Public-safe notes on the developer experience work I lead for Visa Acceptance Platform (VAP).
+description: Three product decisions from my work at Visa, from the developer console to the way our team sets priorities.
 ---
 
-Most of my day job happens inside a team, so I only publish what is public-safe. These are the pieces I can show.
+## [Building a developer platform at scale](/work/visa-acceptance-platform/)
 
-- [A first successful test payment](/work/visa-acceptance-platform). I lead the path developers, partners, and AI agents take to a first successful test payment on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). I lead the direction for guides a person or an agent can finish. The public proof is code-verifier.
-- [Leading the platform work](/work/leading-the-platform). I lead the PM team for developer experience on Visa Acceptance Platform (VAP), a high-trust payment platform. Status: ongoing.
+How a sandbox, an API console and a set of SDKs became a path a new partner could follow.
+
+## [Preparing payment APIs for AI agents](/work/agent-ready-docs/)
+
+What changes when the person looking for a code sample delegates the search to a coding assistant?
+
+## [Leading a platform product team](/work/leading-the-platform/)
+
+How I decide which team should own a problem that crosses product boundaries.

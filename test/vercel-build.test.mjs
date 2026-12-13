@@ -49,8 +49,8 @@ test("every page has a Markdown route, and the 404 pair exists", () => {
 
 test("Vercel copy points at the Vercel address and holds no private data", () => {
   const llms = readFileSync(join(outDir, "llms.txt"), "utf8");
-  assert.ok(llms.includes(`${DEFAULT_SITE_URL}/projects`));
-  assert.ok(!llms.includes(`${GITHUB_PAGES_URL}/projects`));
+  assert.ok(llms.includes(`${DEFAULT_SITE_URL}/lab`));
+  assert.ok(!llms.includes(`${GITHUB_PAGES_URL}/lab`));
   assert.ok(!llms.includes(GITHUB_PAGES_URL));
   for (const name of ["llms.txt", "index.md", "404.md", "about.md", "contact.md"]) {
     const text = readFileSync(join(outDir, name), "utf8");
@@ -69,7 +69,7 @@ const OTHER_PROJECTS = [
 test("other github.io projects stay on github.io", () => {
   const pages = [
     readFileSync(join(outDir, "index.html"), "utf8"),
-    readFileSync(join(outDir, "projects.md"), "utf8"),
+    readFileSync(join(outDir, "lab.md"), "utf8"),
     readFileSync(join(outDir, "building.md"), "utf8"),
     readFileSync(join(outDir, "llms-full.txt"), "utf8"),
   ].join("\n");

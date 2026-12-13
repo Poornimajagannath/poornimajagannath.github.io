@@ -1,21 +1,24 @@
 ---
-title: A first successful test payment
-description: I lead the path to a first successful test payment on Visa Acceptance Platform (VAP).
+title: Building a developer platform at scale
+description: The first time a payment goes through in a sandbox, a developer has evidence that several choices worked together.
 ---
 
-Developers, partners, and AI agents need the same thing at the start. They need a first successful test payment.
+## Where developers lost the thread
 
-## What counts as a first successful test payment?
+A partner could find the right API and still have questions. Which SDK matches this example? Where do I get test credentials? How do I know the response means the authorization succeeded?
 
-A developer can choose an SDK, configure sandbox credentials, send a test request and confirm the expected result in the response. I look at the transitions between these steps. A working code sample still leaves a gap if the developer cannot tell which credentials it needs.
+When I worked directly with partners, I saw how easily a single unanswered question became a support conversation. Those conversations helped shape the developer portal roadmap.
 
-That path was too slow and too hard to follow. A person has to find the right API, pick an SDK, set up a sandbox, and make a call that works. An agent has to do the same thing from the docs.
+## The decision
 
-I lead the product work for that path on Visa Acceptance Platform (VAP). It covers the developer center, the APIs, the SDKs, the docs, sandbox setup, and the agent tools that came later. I do this with a team. I set the direction. I do not do it alone.
+I brought the API console, sandbox setup and technical guides together in the developer portal. The team had to serve two very different readers. An experienced developer might go straight to an endpoint. A first-time integrator needed a sequence they could follow.
 
-Status: shipped, and still changing.
+We kept direct access to the reference and made onboarding a path through the same tools. I later led the Developer Center redesign, using research and experiments to explore where people looked for the sandbox and where to offer help.
 
-Two public places you can open:
+## What shipped
 
-- [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A video series I hosted on payments and the developer center.
-- [Visa Acceptance Developer Center](https://developer.visaacceptance.com/). The public developer site.
+Developers could explore an operation in a live console, try a request with test credentials and take the example back to their application. We also extended the platform so partners could offer a developer experience under their own brand.
+
+[Explore the Visa Acceptance Developer Center](https://developer.visaacceptance.com/)
+
+[Watch the Cybersource Developer Education Series I hosted](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er)

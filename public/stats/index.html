@@ -576,7 +576,7 @@
           const generated = document.getElementById("generated");
           if (data.generatedAt) {
             const when = new Date(data.generatedAt);
-            generated.textContent = `Last ${data.lookbackDays || 7} days · updated ${when.toLocaleString()}`;
+            generated.textContent = `Historical snapshot · ${data.lookbackDays || 7} days ending ${when.toLocaleString()}`;
           } else {
             generated.textContent = "Report not generated yet";
           }

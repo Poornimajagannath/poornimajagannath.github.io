@@ -26,3 +26,12 @@ button{cursor:pointer;gap:6px}button:hover{background:#ffdeea}.hidden,[hidden]{d
 footer{padding:42px 0 64px;border-top:1px solid #dfc3cb;font-size:16px}
 footer nav{flex-wrap:wrap;margin-top:24px}
 @media(max-width:640px){nav{gap:12px;font-size:13px}header nav{padding:20px 5%}.linkedin{padding:9px}.mark{font-size:32px}body{font-size:17px}header{min-height:160px}main{padding:32px 0}h1+p{font-size:20px}}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+#guide-demo{background:#ffdeea;padding:clamp(18px,4vw,34px);border-radius:24px;margin:36px 0}
+#guide-demo small{font:600 11px Arial;text-transform:uppercase;letter-spacing:.095em}
+#guide-demo h2{margin-top:12px}
+#guide-demo button{display:inline-block;margin:4px 0;background:#fff9fc;font-size:15px}
+#guide-demo button[aria-pressed=true]{background:#391828;color:white}
+.sample{background:#fff9fc;border-radius:16px;padding:20px;font-size:16px;margin:16px 0;overflow-wrap:anywhere}
+.sample aside{padding-top:16px;border-top:1px solid #dfc3cb}
+@media(max-width:375px){header nav{gap:8px;font-size:12px;padding:18px 4%}.linkedin{padding:8px}.mark{font-size:27px}#guide-demo button{padding:10px}}

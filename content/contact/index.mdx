@@ -1,24 +1,16 @@
 ---
-title: Contact
-description: How to reach Poornima Jagannath. LinkedIn is the public contact on this site.
+title: Let’s talk
+description: The easiest way to reach me is LinkedIn.
 ---
 
-LinkedIn is the easiest place to reach me.
+[Message me on LinkedIn](https://www.linkedin.com/in/poornima-j/)
 
-This site has no contact form. It does not list a phone number or a street address. The public way to write to me is LinkedIn.
+## About a role
 
-[Open LinkedIn](https://www.linkedin.com/in/poornima-j/)
+Tell me what the team owns, who uses the platform and which decision you’d want a new leader to tackle first. I’m especially interested in the moment a developer moves from evaluating a platform to trusting it with a real application.
 
-[Open the LinkedIn QR page](/linkedin-qr.html)
+## About something you read
 
-I lead developer experience for Visa Acceptance Platform (VAP). A useful note is about the public work on this site: the path to a first successful test payment, docs a person or an agent can follow, the essays, or the small things I build outside work.
+Send the link and the part you’re wrestling with. A concrete example of where a guide fell short or a workflow surprised you makes a great starting point. Please leave credentials and customer data out of examples.
 
-Most of my day job happens inside a team, so I only publish what is public-safe. The notes worth writing about are the ones already on this site.
-
-- [A first successful test payment](/work/visa-acceptance-platform)
-- [Docs a person or an agent can follow](/work/agent-ready-docs)
-- [Leading the platform work](/work/leading-the-platform)
-- [Essays](/writing)
-- [Building](/building)
-
-The same hello, in shorter form, is on [Say hello](/connect). The short bio is on [About](/about). How a visit is handled is on [Privacy](/privacy). GitHub profile for the public tools: [github.com/Poornimajagannath](https://github.com/Poornimajagannath).
+[Open my LinkedIn QR code](/linkedin-qr.html)

@@ -10,7 +10,7 @@
  *   POSTHOG_HOST              Default https://us.posthog.com (use https://eu.posthog.com for EU)
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { resolvePostHogEnv } from "./posthog-env.mjs";
 
@@ -29,7 +29,13 @@ if (!apiKey || !projectId) {
   process.exit(1);
 }
 
-const spec = JSON.parse(
+const portfolio = process.argv.includes("--portfolio");
+const metadata = portfolio ? "posthog/effectiveness-meta.json" : "posthog/dashboard-meta.json";
+if (portfolio && existsSync(join(root,metadata))) {
+  console.log("Already configured", JSON.parse(readFileSync(join(root,metadata),"utf8")).dashboardUrl);
+  process.exit(0);
+}
+const spec = portfolio ? (await import("./effectiveness.mjs")).effectiveness : JSON.parse(
   readFileSync(join(root, "posthog/dashboard-insights.json"), "utf8")
 );
 
@@ -102,9 +108,9 @@ const meta = {
 
 mkdirSync(join(root, "posthog"), { recursive: true });
 writeFileSync(
-  join(root, "posthog/dashboard-meta.json"),
+  join(root, metadata),
   JSON.stringify(meta, null, 2) + "\n"
 );
 
 console.log(`\nOpen your report: ${dashboardUrl}`);
-console.log("Saved metadata to posthog/dashboard-meta.json");
+console.log("Saved metadata to",metadata);

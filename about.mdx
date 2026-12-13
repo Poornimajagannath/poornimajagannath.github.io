@@ -1,33 +1,21 @@
 ---
-title: About
-description: Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP). This is the short public version of that work.
+title: About me
+description: I came to product management through partner integrations. I still like to start with the person trying to make something work.
 ---
 
-I am Poornima Jagannath. I lead developer experience for Visa Acceptance Platform (VAP).
+Kannada is the language I think in when I’m tired. It’s also the language I’m trying to pass on to my daughter. Sometimes that means singing the same song again. Sometimes it means learning enough about iOS to make her a little app.
 
-I work on the APIs, SDKs, docs, and agent tools that help a developer or an AI agent get to a first successful test payment. I also lead the PM team that owns that path. I care about clear writing, good systems, and developer trust.
+I do some of my best thinking on walks. I talk into my phone, go home with a handful of voice notes, and see which questions still interest me a few days later.
 
-Most of my day job happens inside a team. This site publishes the pieces I can show.
+## How I got here
 
-## Selected work
+- **2018 · Partner integrations at Visa.** I helped merchants and technology partners get up and running. I kept hearing questions that the product itself could answer.
+- **2020 · Product Manager.** I moved closer to those questions, working on onboarding, API tools and SDK releases at Cybersource.
+- **2021 · Senior Product Manager.** I led a redesign of the developer experience and worked on bringing AI-assisted discovery into the Developer Center.
+- **2025 · Director of Product Management.** I now lead the PM team responsible for integration experience at Visa Acceptance Platform.
 
-- [A first successful test payment](/work/visa-acceptance-platform). The path developers, partners, and AI agents take on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [code-verifier](https://github.com/Poornimajagannath/code-verifier).
-- [Leading the platform work](/work/leading-the-platform). How I lead the PM team on this path. Status: ongoing.
+## What I value in a team
 
-## Public pieces
+I like a draft that someone can disagree with. A rough guide, a diagram or a working prototype gives people something specific to point at. I’m happiest when a teammate spots something I missed and the next version gets simpler.
 
-- [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A public video series I hosted on payments and the developer center.
-- [code-verifier](https://github.com/Poornimajagannath/code-verifier). A public demo that scans and sandboxes AI-generated code before anyone relies on it.
-
-## Outside work
-
-I write essays on developer experience, AI agents, building in the margins, and the small systems that make room for real life. [Read the essays](/writing).
-
-I also build small things that are not professional case studies. [What's This in Kannada?](/building/whats-this-in-kannada) is an iOS app I am still building for my daughter. It is not released yet. [Blocks for Samaya](https://poornimajagannath.github.io/blocks-for-samaya/) and [Ane's mangoes](https://poornimajagannath.github.io/anes-mangoes/) are small shipped family projects. [See the building notes](/building).
-
-The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
-
-## This site
-
-[Contact](/contact) is how to reach me. LinkedIn is the public link. [Privacy](/privacy) says what a visit on this static site involves. [Say hello](/connect) is the short version of the same links.
+[How I lead a platform team](/work/leading-the-platform/)

@@ -12,8 +12,8 @@ Use this site when you want:
 - The public notes she can show: [A first successful test payment](https://poornimajagannath.github.io/work/visa-acceptance-platform), [Docs a person or an agent can follow](https://poornimajagannath.github.io/work/agent-ready-docs), and [Leading the platform work](https://poornimajagannath.github.io/work/leading-the-platform).
 - The public tools and the video series named on the site: [code-verifier](https://github.com/Poornimajagannath/code-verifier), and the [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er).
 - Essays on developer experience, AI agents, and building this site: [Writing](https://poornimajagannath.github.io/writing).
-- Small things built outside work. What's This in Kannada? is an iOS app for her daughter and is not released yet. Blocks for Samaya and Ane's mangoes are shipped family projects. Start at [Building](https://poornimajagannath.github.io/building).
-- Things she built with AI agents for her daughter: daily learning cards, number blocks, shlokas, a mango counting game, a kitchen-table newspaper, bedtime stories, and picture-book stories. Start at [Projects](https://poornimajagannath.github.io/projects).
+- Small things built outside work. What's This in Kannada? is an iOS app for her daughter and is not released yet. Blocks for Samaya and Ane's mangoes are shipped family projects. Start at [Lab](https://poornimajagannath.github.io/lab/).
+- Things she built with AI agents for her daughter: daily learning cards, number blocks, shlokas, a mango counting game, a kitchen-table newspaper, bedtime stories, and picture-book stories. See [Lab](https://poornimajagannath.github.io/lab/).
 - A way to reach her. LinkedIn is the public contact: https://www.linkedin.com/in/poornima-j/ . The page is [Contact](https://poornimajagannath.github.io/contact). There is no phone number and no street address on the site.
 
 Most of the day job stays inside the team. Only public-safe notes are published here. If a link does not open, start again at the [homepage](https://poornimajagannath.github.io/) or this file.
@@ -22,38 +22,33 @@ Short bio: [About](https://poornimajagannath.github.io/about). How a visit is ha
 
 ## About
 
-- [About](https://poornimajagannath.github.io/about): Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP). This is the short public version of that work.
+- [About me](https://poornimajagannath.github.io/about): I came to product management through partner integrations. I still like to start with the person trying to make something work.
 
 ## Building
 
-- [Building](https://poornimajagannath.github.io/building): Small things I build outside work. Family projects that have shipped, and an iOS app that is not released yet. These are not professional case studies.
 - [Building What's This in Kannada?](https://poornimajagannath.github.io/building/whats-this-in-kannada): A small iOS app for my daughter that teaches Kannada words through images, voice, and play — and what it taught me about language, product, and AI.
 
 ## Contact
 
-- [Contact](https://poornimajagannath.github.io/contact): How to reach Poornima Jagannath. LinkedIn is the public contact on this site.
+- [Let’s talk](https://poornimajagannath.github.io/contact): The easiest way to reach me is LinkedIn.
+
+## Lab
+
+- [Lab](https://poornimajagannath.github.io/lab): Try a small experiment, inspect the code behind a prototype or play something I made at home.
 
 ## Privacy
 
 - [Privacy](https://poornimajagannath.github.io/privacy): How this personal site handles a visit. Static pages, no account, no contact form.
 
-## Projects
-
-- [Projects](https://poornimajagannath.github.io/projects): Things I built with AI agents for my daughter. Learning pages, a kitchen-table newspaper, bedtime stories, and picture books.
-
-## Say hello
-
-- [Say hello](https://poornimajagannath.github.io/connect): How to reach Poornima Jagannath, and where to read the selected work and essays.
-
 ## Selected work
 
-- [Selected work](https://poornimajagannath.github.io/work): Public-safe notes on the developer experience work I lead for Visa Acceptance Platform (VAP).
-- [A first successful test payment](https://poornimajagannath.github.io/work/visa-acceptance-platform): I lead the path to a first successful test payment on Visa Acceptance Platform (VAP).
-- [Docs a person or an agent can follow](https://poornimajagannath.github.io/work/agent-ready-docs): How to tell whether a guide helps a person or an agent finish a task.
-- [Leading the platform work](https://poornimajagannath.github.io/work/leading-the-platform): I lead the PM team for developer experience on Visa Acceptance Platform (VAP), a high-trust payment platform.
+- [Selected work](https://poornimajagannath.github.io/work): Three product decisions from my work at Visa, from the developer console to the way our team sets priorities.
+- [Building a developer platform at scale](https://poornimajagannath.github.io/work/visa-acceptance-platform): The first time a payment goes through in a sandbox, a developer has evidence that several choices worked together.
+- [Preparing payment APIs for AI agents](https://poornimajagannath.github.io/work/agent-ready-docs): A coding assistant can write a plausible integration using the wrong version of a library. How do we give it a better starting point?
+- [Leading a platform product team](https://poornimajagannath.github.io/work/leading-the-platform): When a partner gets stuck between two products, both roadmaps can look healthy.
 
 ## Writing
 
-- [Writing](https://poornimajagannath.github.io/writing): Essays on developer experience, AI agents, building in the margins, and the small systems that make room for real life.
+- [Writing](https://poornimajagannath.github.io/writing): Field notes on the tools I use, the things I build and the questions I bring home.
 - [Buying back time with AI agents](https://poornimajagannath.github.io/writing/buying-back-time-with-ai-agents): What a small Slack fleet of AI agents is teaching me about reclaiming time, staying present, and shipping imperfect systems.
 - [How this site came together](https://poornimajagannath.github.io/writing/building-this-site-in-the-ai-era): How voice notes, Codex, Markdown, Astro, and Blume turned into a personal site built for people and AI tools to read.

@@ -2,55 +2,27 @@
 
 > Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP). Selected work, essays, and small things built outside work.
 
-# About
+# About me
 Source: https://poornimajagannath.github.io/about
 
-I am Poornima Jagannath. I lead developer experience for Visa Acceptance Platform (VAP).
+Kannada is the language I think in when I’m tired. It’s also the language I’m trying to pass on to my daughter. Sometimes that means singing the same song again. Sometimes it means learning enough about iOS to make her a little app.
 
-I work on the APIs, SDKs, docs, and agent tools that help a developer or an AI agent get to a first successful test payment. I also lead the PM team that owns that path. I care about clear writing, good systems, and developer trust.
+I do some of my best thinking on walks. I talk into my phone, go home with a handful of voice notes, and see which questions still interest me a few days later.
 
-Most of my day job happens inside a team. This site publishes the pieces I can show.
+## How I got here
 
-## Selected work
+- **2018 · Partner integrations at Visa.** I helped merchants and technology partners get up and running. I kept hearing questions that the product itself could answer.
+- **2020 · Product Manager.** I moved closer to those questions, working on onboarding, API tools and SDK releases at Cybersource.
+- **2021 · Senior Product Manager.** I led a redesign of the developer experience and worked on bringing AI-assisted discovery into the Developer Center.
+- **2025 · Director of Product Management.** I now lead the PM team responsible for integration experience at Visa Acceptance Platform.
 
-- [A first successful test payment](/work/visa-acceptance-platform). The path developers, partners, and AI agents take on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). Public proof: [code-verifier](https://github.com/Poornimajagannath/code-verifier).
-- [Leading the platform work](/work/leading-the-platform). How I lead the PM team on this path. Status: ongoing.
+## What I value in a team
 
-## Public pieces
+I like a draft that someone can disagree with. A rough guide, a diagram or a working prototype gives people something specific to point at. I’m happiest when a teammate spots something I missed and the next version gets simpler.
 
-- [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A public video series I hosted on payments and the developer center.
-- [code-verifier](https://github.com/Poornimajagannath/code-verifier). A public demo that scans and sandboxes AI-generated code before anyone relies on it.
-
-## Outside work
-
-I write essays on developer experience, AI agents, building in the margins, and the small systems that make room for real life. [Read the essays](/writing).
-
-I also build small things that are not professional case studies. [What's This in Kannada?](/building/whats-this-in-kannada) is an iOS app I am still building for my daughter. It is not released yet. [Blocks for Samaya](https://poornimajagannath.github.io/blocks-for-samaya/) and [Ane's mangoes](https://poornimajagannath.github.io/anes-mangoes/) are small shipped family projects. [See the building notes](/building).
-
-The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
-
-## This site
-
-[Contact](/contact) is how to reach me. LinkedIn is the public link. [Privacy](/privacy) says what a visit on this static site involves. [Say hello](/connect) is the short version of the same links.
+[How I lead a platform team](/work/leading-the-platform/)
 
 ---
-
-# Building
-Source: https://poornimajagannath.github.io/building
-
-These are small things I make outside work. They are not professional case studies. The [projects](/projects) page lists the learning pages and the things I make at home for my daughter.
-
-## Not released yet
-
-- [What's This in Kannada?](/building/whats-this-in-kannada). A small iOS app for my daughter. Not released yet. [View the code](https://github.com/Poornimajagannath/whats-this-in-kannada).
-
-## Shipped family projects
-
-Small games I made for my kids. They are playable. They are not case studies from work.
-
-- [Blocks for Samaya](https://poornimajagannath.github.io/blocks-for-samaya/). A small shipped family project. A counting toy.
-- [Ane's mangoes](https://poornimajagannath.github.io/anes-mangoes/). A small shipped family project. A counting game.
 
 ---
 
@@ -83,82 +55,37 @@ The app is not out yet. I am still building it. There are words to add, edges to
 
 ---
 
-# Say hello
-Source: https://poornimajagannath.github.io/connect
-
-LinkedIn is the easiest place to reach me.
-
-I lead developer experience for Visa Acceptance Platform (VAP).
-
-[Open LinkedIn](https://www.linkedin.com/in/poornima-j/)
-
-- [See selected work](/work)
-- [Read the essays](/writing)
-- [Open the LinkedIn QR page](/linkedin-qr.html)
-- [About](/about)
-- [Contact](/contact)
-- [Privacy](/privacy)
-
 ---
 
-# Contact
+# Let’s talk
 Source: https://poornimajagannath.github.io/contact
 
-LinkedIn is the easiest place to reach me.
+[Message me on LinkedIn](https://www.linkedin.com/in/poornima-j/)
 
-This site has no contact form. It does not list a phone number or a street address. The public way to write to me is LinkedIn.
+## About a role
 
-[Open LinkedIn](https://www.linkedin.com/in/poornima-j/)
+Tell me what the team owns, who uses the platform and which decision you’d want a new leader to tackle first. I’m especially interested in the moment a developer moves from evaluating a platform to trusting it with a real application.
 
-[Open the LinkedIn QR page](/linkedin-qr.html)
+## About something you read
 
-I lead developer experience for Visa Acceptance Platform (VAP). A useful note is about the public work on this site: the path to a first successful test payment, docs a person or an agent can follow, the essays, or the small things I build outside work.
+Send the link and the part you’re wrestling with. A concrete example of where a guide fell short or a workflow surprised you makes a great starting point. Please leave credentials and customer data out of examples.
 
-Most of my day job happens inside a team, so I only publish what is public-safe. The notes worth writing about are the ones already on this site.
-
-- [A first successful test payment](/work/visa-acceptance-platform)
-- [Docs a person or an agent can follow](/work/agent-ready-docs)
-- [Leading the platform work](/work/leading-the-platform)
-- [Essays](/writing)
-- [Building](/building)
-
-The same hello, in shorter form, is on [Say hello](/connect). The short bio is on [About](/about). How a visit is handled is on [Privacy](/privacy). GitHub profile for the public tools: [github.com/Poornimajagannath](https://github.com/Poornimajagannath).
+[Open my LinkedIn QR code](/linkedin-qr.html)
 
 ---
 
-# Privacy
-Source: https://poornimajagannath.github.io/privacy
+# Lab
+Source: https://poornimajagannath.github.io/lab
 
-This is my personal site. The pages are static files: selected work, essays, small projects, and how to reach me. There is no account to create and no contact form to fill in.
+## Code Verifier
 
-I do not ask you for a name, an email address, a phone number, or a street address. I do not publish a phone number, a home address, or a date of birth here.
+Paste a generated snippet into this demo to see which patterns it flags. An optional Docker sandbox lets you try the code in isolation. A clean scan alone cannot establish that code is safe.
 
-## Hosting
+[Explore Code Verifier on GitHub](https://github.com/Poornimajagannath/code-verifier)
 
-GitHub Pages hosts the files. I do not run a separate server for these pages. GitHub may keep its usual request logs for the host. That logging belongs to GitHub.
+## What’s This in Kannada?
 
-## Visits
-
-Each page loads [PostHog](https://posthog.com) from `us.i.posthog.com`. I use it to see which pages people open and whether a page was helpful. On work, writing, and other article pages, the "Was this page helpful?" buttons send a yes or a no. The script can also record a click and how long a visit lasts. It does not ask you to sign in.
-
-A public summary of those visits is on the [stats page](/stats). You can block third-party scripts in your browser if you do not want this measurement.
-
-## Links that leave the site
-
-Some links go to LinkedIn, GitHub, and YouTube. Those sites have their own privacy practices. I do not control them. The LinkedIn link is the public way to reach me: [poornima-j on LinkedIn](https://www.linkedin.com/in/poornima-j/).
-
-## What I do with this
-
-I use the visit counts to see what is read. I do not sell visitor information, and I do not pass a list of readers to anyone else.
-
-Questions about this page can go through LinkedIn, the same way as any other note. [Contact](/contact) has that link. [About](/about) is the short bio.
-
----
-
-# Projects
-Source: https://poornimajagannath.github.io/projects
-
-These are things I built with AI agents for my family and for my daughter.
+An iOS word game in progress. My daughter tests early versions. [Read the story](/building/whats-this-in-kannada/) or [see the code](https://github.com/Poornimajagannath/whats-this-in-kannada).
 
 ## Daily learning cards
 
@@ -196,81 +123,142 @@ I use an AI helper for a calm bedtime with my daughter. It gives a gentle, sooth
 
 I make picture-book stories for my daughter with AI, and each story has matching illustrations.
 
+
+[Try the standalone counting toy](https://poornimajagannath.github.io/blocks-for-samaya/)
+
+---
+
+# Privacy
+Source: https://poornimajagannath.github.io/privacy
+
+This is my personal site. The pages are static files: selected work, essays, small projects, and how to reach me. There is no account to create and no contact form to fill in.
+
+I do not ask you for a name, an email address, a phone number, or a street address. I do not publish a phone number, a home address, or a date of birth here.
+
+## Hosting
+
+GitHub Pages hosts the files. I do not run a separate server for these pages. GitHub may keep its usual request logs for the host. That logging belongs to GitHub.
+
+## Visits
+
+Each page loads [PostHog](https://posthog.com) from `us.i.posthog.com`. I use it to see which pages people open and whether a page was helpful. On work, writing, and other article pages, the "Was this page helpful?" buttons send a yes or a no. The script can also record a click and how long a visit lasts. It does not ask you to sign in.
+
+I measure visits to work samples, reading progress, interactions with the Lab and clicks through to LinkedIn. I cannot see what you do on LinkedIn. The [stats page](/stats) shows a dated snapshot. You can block third-party scripts in your browser if you do not want this measurement.
+
+## Links that leave the site
+
+Some links go to LinkedIn, GitHub, and YouTube. Those sites have their own privacy practices. I do not control them. The LinkedIn link is the public way to reach me: [poornima-j on LinkedIn](https://www.linkedin.com/in/poornima-j/).
+
+## What I do with this
+
+I use the visit counts to see what is read. I do not sell visitor information, and I do not pass a list of readers to anyone else.
+
+Questions about this page can go through LinkedIn, the same way as any other note. [Contact](/contact) has that link. [About](/about) is the short bio.
+
+---
+
 ---
 
 # Selected work
 Source: https://poornimajagannath.github.io/work
 
-Most of my day job happens inside a team, so I only publish what is public-safe. These are the pieces I can show.
+## [Building a developer platform at scale](/work/visa-acceptance-platform/)
 
-- [A first successful test payment](/work/visa-acceptance-platform). I lead the path developers, partners, and AI agents take to a first successful test payment on Visa Acceptance Platform (VAP). Status: shipped, and still changing.
-- [Docs a person or an agent can follow](/work/agent-ready-docs). I lead the direction for guides a person or an agent can finish. The public proof is code-verifier.
-- [Leading the platform work](/work/leading-the-platform). I lead the PM team for developer experience on Visa Acceptance Platform (VAP), a high-trust payment platform. Status: ongoing.
+How a sandbox, an API console and a set of SDKs became a path a new partner could follow.
+
+## [Preparing payment APIs for AI agents](/work/agent-ready-docs/)
+
+What changes when the person looking for a code sample delegates the search to a coding assistant?
+
+## [Leading a platform product team](/work/leading-the-platform/)
+
+How I decide which team should own a problem that crosses product boundaries.
 
 ---
 
-# Docs a person or an agent can follow
+# Preparing payment APIs for AI agents
 Source: https://poornimajagannath.github.io/work/agent-ready-docs
 
-A doc can pass a link check and still fail when someone tries to finish a real integration. The same thing happens when a coding agent tries to follow it.
+## Moving the reference into the editor
 
-## How do you test documentation for AI agents?
+When a developer reads a guide, they can switch tabs to check an SDK method. An assistant working inside an editor needs its own way to look up current information.
 
-Give a person and an AI agent the same task using only the guide. Check whether each can choose the right input, complete the request and recognize success without guessing. For example, a fictional checkout guide that asks for an amount of $12.50 needs to specify whether the API expects 12.50 dollars or 1250 cents.
+I worked on two parts of that problem. I created machine-readable paths into the documentation so agents could find the relevant guides. Our team also shipped CyberSource Developer MCP, which connects coding assistants to live SDK documentation through the Model Context Protocol.
 
-Start with a real task and give someone only the guide. Watch where they get stuck, what they have to guess, and whether they can tell when they succeeded. Those gaps tell you what to fix.
+## What I would test
 
-[code-verifier](https://github.com/Poornimajagannath/code-verifier) scans and sandboxes AI-generated code before anyone relies on it.
+I’d give a person and an assistant the same task and the same guide. Can they choose the right input, complete the request and recognize a successful response? I’d mark every place they need to guess, even if they happen to get the answer right.
+
+The difference matters in payments. A syntactically correct request can still authorize the wrong amount.
+
+[Explore the public CyberSource Developer MCP repository](https://github.com/CyberSource/cybersource-developer-mcp)
 
 ---
 
-# Leading the platform work
+# Leading a platform product team
 Source: https://poornimajagannath.github.io/work/leading-the-platform
 
-Visa Acceptance Platform (VAP) is a high-trust payment platform. People and agents integrate with it when the next step is clear.
+## Choosing what to own
 
-## How do I prioritize developer experience work?
+I lead PMs working across developer tools, APIs and authentication. An integration can touch all three before a developer has anything to show for it. A question that looks like a documentation request might actually be a missing product decision.
 
-I ask the product managers I lead to identify the step where a developer gets stuck. Then we define what the developer should be able to do after our change. For a sandbox guide, that could mean recognizing a successful test response without asking for help.
+Consider a developer who can run a sample but cannot get it working in their own app. We could write another tutorial, change how credentials are issued or improve the error message. Choosing too early commits three teams to three different versions of the problem.
 
-I lead the PM team for developer experience on that platform. I set the direction with them. We decide what to take on, what to leave alone, and how to write the path so someone else can follow it. The work is shared. I do not treat a team result as my own solo work.
+## The questions I ask
 
-Three things matter to me here. Clear writing. Good systems. Developer trust.
+1. **What did the developer try?** I want to see the step they took and what came back.
+2. **Where should the fix live?** If every guide needs the same warning, the product may be the better place to fix it.
+3. **What can we leave alone?** Choosing a smaller intervention lets us see whether our diagnosis was right.
 
-Two pieces of that work are written up separately. [A first successful test payment](/work/visa-acceptance-platform) is the path. [Docs a person or an agent can follow](/work/agent-ready-docs) is how I check that a guide can be followed.
+## How I share the work
 
-Status: ongoing. This is how the work is led, not a single launch.
+I set the direction and the standards for customer discovery, reporting and escalation. The PM closest to the problem needs room to make the call. My job is to help resolve competing priorities and make it clear who owns the next step.
+
+[See how this plays out in developer onboarding](/work/visa-acceptance-platform/)
 
 ---
 
-# A first successful test payment
+# Building a developer platform at scale
 Source: https://poornimajagannath.github.io/work/visa-acceptance-platform
 
-Developers, partners, and AI agents need the same thing at the start. They need a first successful test payment.
+## Where developers lost the thread
 
-## What counts as a first successful test payment?
+A partner could find the right API and still have questions. Which SDK matches this example? Where do I get test credentials? How do I know the response means the authorization succeeded?
 
-A developer can choose an SDK, configure sandbox credentials, send a test request and confirm the expected result in the response. I look at the transitions between these steps. A working code sample still leaves a gap if the developer cannot tell which credentials it needs.
+When I worked directly with partners, I saw how easily a single unanswered question became a support conversation. Those conversations helped shape the developer portal roadmap.
 
-That path was too slow and too hard to follow. A person has to find the right API, pick an SDK, set up a sandbox, and make a call that works. An agent has to do the same thing from the docs.
+## The decision
 
-I lead the product work for that path on Visa Acceptance Platform (VAP). It covers the developer center, the APIs, the SDKs, the docs, sandbox setup, and the agent tools that came later. I do this with a team. I set the direction. I do not do it alone.
+I brought the API console, sandbox setup and technical guides together in the developer portal. The team had to serve two very different readers. An experienced developer might go straight to an endpoint. A first-time integrator needed a sequence they could follow.
 
-Status: shipped, and still changing.
+We kept direct access to the reference and made onboarding a path through the same tools. I later led the Developer Center redesign, using research and experiments to explore where people looked for the sandbox and where to offer help.
 
-Two public places you can open:
+## What shipped
 
-- [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er). A video series I hosted on payments and the developer center.
-- [Visa Acceptance Developer Center](https://developer.visaacceptance.com/). The public developer site.
+Developers could explore an operation in a live console, try a request with test credentials and take the example back to their application. We also extended the platform so partners could offer a developer experience under their own brand.
+
+[Explore the Visa Acceptance Developer Center](https://developer.visaacceptance.com/)
+
+[Watch the Cybersource Developer Education Series I hosted](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er)
 
 ---
 
 # Writing
 Source: https://poornimajagannath.github.io/writing
 
-- [How this site came together](/writing/building-this-site-in-the-ai-era)
-- [Building "What's This in Kannada?"](/building/whats-this-in-kannada)
-- [Buying back time with AI agents](/writing/buying-back-time-with-ai-agents)
+## Developer platforms
+
+[Testing a guide with an AI agent](/work/agent-ready-docs/) · From the case studies, a practical way to catch missing instructions.
+
+## Building with AI
+
+[Buying back time with AI agents](/writing/buying-back-time-with-ai-agents/) · A Slack team of my own, a research assistant called Sherlock and a surprisingly complicated birthday party.
+
+[How this site came together](/writing/building-this-site-in-the-ai-era/) · The long way from a voice note on a walk to a page on the web.
+
+## Life outside the roadmap
+
+[Building “What’s This in Kannada?”](/building/whats-this-in-kannada/) · What my daughter taught me by pointing at a picture.
 
 ---
 

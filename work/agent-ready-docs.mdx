@@ -1,14 +1,18 @@
 ---
-title: Docs a person or an agent can follow
-description: How to tell whether a guide helps a person or an agent finish a task.
+title: Preparing payment APIs for AI agents
+description: A coding assistant can write a plausible integration using the wrong version of a library. How do we give it a better starting point?
 ---
 
-A doc can pass a link check and still fail when someone tries to finish a real integration. The same thing happens when a coding agent tries to follow it.
+## Moving the reference into the editor
 
-## How do you test documentation for AI agents?
+When a developer reads a guide, they can switch tabs to check an SDK method. An assistant working inside an editor needs its own way to look up current information.
 
-Give a person and an AI agent the same task using only the guide. Check whether each can choose the right input, complete the request and recognize success without guessing. For example, a fictional checkout guide that asks for an amount of $12.50 needs to specify whether the API expects 12.50 dollars or 1250 cents.
+I worked on two parts of that problem. I created machine-readable paths into the documentation so agents could find the relevant guides. Our team also shipped CyberSource Developer MCP, which connects coding assistants to live SDK documentation through the Model Context Protocol.
 
-Start with a real task and give someone only the guide. Watch where they get stuck, what they have to guess, and whether they can tell when they succeeded. Those gaps tell you what to fix.
+## What I would test
 
-[code-verifier](https://github.com/Poornimajagannath/code-verifier) scans and sandboxes AI-generated code before anyone relies on it.
+I’d give a person and an assistant the same task and the same guide. Can they choose the right input, complete the request and recognize a successful response? I’d mark every place they need to guess, even if they happen to get the answer right.
+
+The difference matters in payments. A syntactically correct request can still authorize the wrong amount.
+
+[Explore the public CyberSource Developer MCP repository](https://github.com/CyberSource/cybersource-developer-mcp)

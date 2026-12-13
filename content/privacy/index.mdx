@@ -15,7 +15,7 @@ GitHub Pages hosts the files. I do not run a separate server for these pages. Gi
 
 Each page loads [PostHog](https://posthog.com) from `us.i.posthog.com`. I use it to see which pages people open and whether a page was helpful. On work, writing, and other article pages, the "Was this page helpful?" buttons send a yes or a no. The script can also record a click and how long a visit lasts. It does not ask you to sign in.
 
-A public summary of those visits is on the [stats page](/stats). You can block third-party scripts in your browser if you do not want this measurement.
+I measure visits to work samples, reading progress, interactions with the Lab and clicks through to LinkedIn. I cannot see what you do on LinkedIn. The [stats page](/stats) shows a dated snapshot. You can block third-party scripts in your browser if you do not want this measurement.
 
 ## Links that leave the site
 

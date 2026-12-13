@@ -143,11 +143,11 @@ test("the visual theme stays cream, blush, sky, Lora, and navy pills", () => {
   assert.match(missing, /border-radius:\s*999px/);
   assert.match(missing, /backdrop-filter:\s*blur\(16px\)/);
   assert.match(missing, /#172033/);
-  assert.match(read("pages/index.astro"), /id="lab"/);
+  assert.match(read("pages/index.astro"), /href="\/lab\/"/);
   assert.equal(read("assets/frost-p.css"), read("public/assets/frost-p.css"));
 });
 
-test("the homepage has a projects section for the family pages", () => {
+test("Lab contains the family projects and the homepage links to them", () => {
   const blurbs = [
     "I made a page of short play cards for my daughter. Each day it shows a new set, including numbers, letters, feelings, and Kannada.",
     "I made a counting page for my daughter. It shows a number, the Kannada word, and a tower of blocks she can tap, and a later screen where groups of blocks join.",
@@ -158,26 +158,14 @@ test("the homepage has a projects section for the family pages", () => {
     "I make picture-book stories for my daughter with AI, and each story has matching illustrations.",
   ];
   const home = read("pages/index.astro");
-  const start = home.indexOf('id="projects"');
-  const end = home.indexOf('id="writing"');
-  assert.ok(start > 0 && end > start, "projects section should sit before the essays");
-  const section = home.slice(start, end).replace(/\s+/g, " ");
-  const order = [
-    "learning-cards",
-    "number-blocks",
-    "shlokas",
-    "mango-game",
-    "newspaper",
-    "bedtime",
-    "storybooks",
-  ];
-  let at = 0;
-  for (const id of order) {
-    const next = section.indexOf(`data-project="${id}"`, at);
-    assert.ok(next > at, `${id} is missing or out of order`);
+  assert.ok(!home.includes("Daily learning cards"));
+  const section = read("content/lab/index.mdx").replace(/\s+/g, " ");
+  let at = -1;
+  for (const blurb of blurbs) {
+    const next = section.indexOf(blurb);
+    assert.ok(next > at, blurb);
     at = next;
   }
-  for (const blurb of blurbs) assert.ok(section.includes(blurb), blurb);
   for (const url of [
     "https://poornimajagannath.github.io/tiny-cards-yn1lv2/today.html",
     "https://poornimajagannath.github.io/tiny-cards-yn1lv2/blocks.html",
@@ -186,32 +174,21 @@ test("the homepage has a projects section for the family pages", () => {
   ]) {
     assert.ok(section.includes(url), url);
   }
-  assert.equal(section.match(/target="_blank"/g).length, 4);
-  for (const id of ["newspaper", "bedtime", "storybooks"]) {
-    const item = section.slice(
-      section.indexOf(`data-project="${id}"`),
-      section.indexOf("</li>", section.indexOf(`data-project="${id}"`)),
-    );
-    assert.equal(item.includes("<a "), false, `${id} should stay text-only`);
+  assert.ok(!section.split('## Kitchen-table newspaper')[1].split('## Illustrated storybooks')[0].includes(']('));
+  assert.ok(read("lab/index.html").includes('id="guide-demo"'));
+  assert.ok(read("scripts/llms-when-to-use.md").includes('[Lab]'));
+  assert.ok(read("llms.txt").includes('## When to reach out'));
+  for(const [old,target] of [['connect','contact'],['building','lab'],['projects','lab']]){
+    assert.ok(read(old+'/index.html').includes('url=/'+target+'/'));
+    assert.ok(!read('sitemap.xml').includes('/'+old+'/</loc>'));
   }
-  assert.doesNotMatch(section, /Samaya|Ane's|Ane’s|\bAne\b|Grok|Firstmate|Tradbot|Deadline Keeper|\bVAC\b|VAP/);
-  const notes = read("content/projects/index.mdx").replace(/\s+/g, " ");
-  for (const blurb of blurbs) assert.ok(notes.includes(blurb), `projects page missing: ${blurb}`);
-  assert.match(home, /Daily learning cards/);
-  assert.match(home, /Illustrated storybooks/);
-  assert.match(read("scripts/llms-when-to-use.md"), /\[Projects\]\(https:\/\/poornimajagannath\.github\.io\/projects\)/);
-  const published = ["index.html", "llms.txt", "llms-full.txt", "projects.md", "index.md"].map(read).join("\n");
-  assert.match(published, /id="projects"/);
-  assert.match(published, /Daily learning cards/);
-  assert.match(published, /Illustrated storybooks/);
-  assert.match(read("llms.txt"), /## When to reach out \/ when to use this/);
   const copies = [
     "pages/index.astro",
-    "content/projects/index.mdx",
+    "content/lab/index.mdx",
     "index.html",
     "llms.txt",
     "llms-full.txt",
-    "projects.md",
+    "lab.md",
     "index.md",
   ]
     .map(read)
@@ -260,4 +237,15 @@ test("the site text has no phone, street address, or date of birth", () => {
     [],
     findings.map((hit) => `${hit.path}:${hit.line} ${hit.kind}: ${hit.match}`).join("\n"),
   );
+});
+
+test("all indexed pages use one PostHog loader, portfolio events and shared navigation",()=>{
+  for (const [,url] of read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const html=read(new URL(url).pathname.slice(1)+'index.html');
+    for (const file of ['posthog-config','posthog-loader','portfolio-events']) {
+      assert.equal(html.split('/assets/'+file+'.js').length,2,url);
+    }
+    for(const link of ['/lab/','/about','/contact','/work/','/writing/']) assert.ok(html.includes('href="'+link+'"'),url);
+  }
+  assert.equal(read('public/assets/portfolio-events.js'),read('assets/portfolio-events.js'));
 });
