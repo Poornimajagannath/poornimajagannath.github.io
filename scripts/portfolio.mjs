@@ -1,3 +1,4 @@
+import {showcase} from "./work-showcase.mjs";
 import {readFileSync as read, writeFileSync as write} from 'node:fs';
 import {join} from 'node:path';
 
@@ -28,6 +29,7 @@ export function renderPortfolio(root) {
     if(!body) throw Error('Missing article '+path);
     if(path==='lab/') body=body.replace(/<h2/,demo+'<h2');
     const title=body.match(/<h1[^>]*>(.*?)<\/h1>/s)[1].replace(/<[^>]*>/g,'');
+    if(path==='work/') body=showcase(body);
     const description=html.match(/<meta name="description" content="([^"]*)"/)[1];
     const group=path.split('/')[0];
     const nested=path.split('/').length>2;
@@ -49,7 +51,7 @@ export function renderPortfolio(root) {
 <meta property="og:type" content="${nested?'article':'website'}"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${base}assets/rose-arch.webp">
 <script type="application/ld+json">${JSON.stringify(data).replaceAll('<','\\u003c')}</script>
-<link rel="stylesheet" href="/assets/reading.css"></head><body>
+<link rel="stylesheet" href="/assets/reading.css">${path==='work/'?'<link rel="stylesheet" href="/assets/work.css">':''}</head><body>
 <header>${nav}<div>${back}</div></header>
 <main><article data-section="${group}">${body}${lab}</article>${feedback}${script}</main>${footer}
 <script src="/assets/posthog-config.js"></script><script src="/assets/posthog-loader.js"></script><script src="/assets/portfolio-events.js"></script></body></html>`);

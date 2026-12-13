@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none" stroke="#86465d" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7">
+<ellipse cx="194" cy="149" rx="160" ry="105" fill="#f9bcd0" stroke="none" transform="rotate(-16 194 149)"/>
+<path d="M28 129C-16 303 407 142 371 56q-7-17-58-8" stroke="#fff7f4" stroke-width="3"/>
+<g transform="rotate(-7 160 128)">
+<rect x="58" y="53" width="235" height="160" rx="14" fill="#eda6be"/>
+<rect x="51" y="46" width="235" height="160" rx="14" fill="#fffbf6"/>
+<path d="M52 78h233"/><g fill="#edabc0"><circle cx="69" cy="62" r="3"/><circle cx="81" cy="62" r="3"/><circle cx="93" cy="62" r="3"/></g>
+<text x="114" y="67" stroke="none" fill="#68364a" font-family="monospace" font-size="13">Sandbox</text>
+<path d="m76 99 7 7-7 7m18-7h40m10 0h47m-98 22h16m12 0h40m-68 21h49m10 0h32" stroke-width="5" stroke="#c489a1"/>
+<rect x="75" y="169" width="98" height="22" rx="11" fill="#ffd3df"/><path d="M90 180h27m27 0h13m-5-5 5 5-5 5"/>
+</g>
+<g transform="rotate(9 280 172)">
+<path d="M222 103h115v129l-10-6-9 6-10-6-9 6-10-6-10 6-9-6-10 6-9-6-10 6-10-6-9 6Z" fill="#f3b9c8"/>
+<path d="M216 97h115v129l-10-6-9 6-10-6-9 6-10-6-10 6-9-6-10 6-9-6-10 6-10-6-9 6Z" fill="#fffaf4"/>
+<circle cx="273" cy="131" r="20" fill="#dcebdd"/><path d="m264 132 6 6 12-14" stroke="#42634c" stroke-width="3"/>
+<text x="273" y="172" text-anchor="middle" font-size="15" font-family="Georgia,serif" stroke="none" fill="#5b263c">Authorized</text>
+<path d="M232 187h84" stroke-dasharray="3 5"/><path d="M236 202h37m21 0h18"/>
+</g>
+<path d="M319 54v26m-13-13h26m14 10v12m-6-6h12M55 221v18m-9-9h18"/>
+</svg>
