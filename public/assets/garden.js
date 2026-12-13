@@ -6,6 +6,7 @@
   const button = hero.querySelector('button');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const portrait = matchMedia('(max-aspect-ratio:11/10)');
+  const compact = matchMedia('(max-width:760px),(max-height:520px) and (max-width:960px)');
   const random = () => Math.random();
   const petals = Array.from({length: 22}, () => ({
     x: random(), z: random(), phase: random()*6.28, offset: random()
@@ -18,7 +19,7 @@
 
   function paint(t) {
     const mobile = portrait.matches;
-    const water = height * (mobile ? .923 : .785);
+    const water = compact.matches ? height : height * (mobile ? .923 : .785);
     ctx.clearRect(0, 0, width, height);
     // A broad shaft of warm light crosses the left wall.
     const x = width*(.21+.13*sin(.42*t));
@@ -30,7 +31,7 @@
     ctx.fillRect(0,0,width,water);
     // Short horizontal highlights drift in bands, longer toward the viewer.
     ctx.fillStyle = '#fff6d7';
-    for (const l of lights) {
+    if (!compact.matches) for (const l of lights) {
       const wave = t*(1.6+l.size)+l.phase;
       const length = (2+13*l.size)*(1+l.y)*Math.min(1,width/850);
       ctx.globalAlpha = .72*Math.pow((1+sin(wave))*.5,4);
@@ -40,14 +41,16 @@
       ctx.fill();
     }
     ctx.globalAlpha = 1;
-    for (const p of petals.slice(0, mobile ? 11 : 22)) {
+    for (const p of petals.slice(0, compact.matches ? 7 : mobile ? 11 : 22)) {
       const fall = (p.offset + t*(.043+.046*p.z))%1;
       const angle = p.phase + t*(1.3+p.z);
       const y = (water+20)*fall-15;
       const x = width*((p.x+fall*.18+.033*sin(angle*.65))%1);
       // Leave the central text clear.
       const edge = Math.min(1, Math.max(0,(Math.abs(x/width-.5)-.22)*9));
-      const opacity = mobile && fall>.66 ? 1 : edge;
+      const opacity = compact.matches
+        ? Math.max(0,Math.min(1,(Math.abs(x/width-.5)-.32)*9,(y-64)/30))
+        : mobile && fall>.66 ? 1 : edge;
       if(!opacity) continue;
       const size = (4+10*p.z)*(mobile ? .65 : 1);
       ctx.save();

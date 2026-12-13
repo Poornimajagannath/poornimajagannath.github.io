@@ -62,6 +62,29 @@ footer a{text-decoration:underline;text-underline-offset:4px}footer a:first-chil
 @media(max-width:760px){main{grid-template-columns:1fr;gap:36px;padding:36px 0}nav{gap:12px;font-size:13px;padding:18px 4%}.linkedin{padding:10px}.mark{font-size:32px}footer{font-size:14px;gap:12px}}
 @media(max-width:375px){nav{gap:8px;font-size:12px}.linkedin{padding:8px}.mark{font-size:27px}}
 @media(prefers-reduced-motion:reduce){.art:before{transition:none}}
+@media(max-width:760px),(max-height:520px) and (max-width:960px){
+  header{height:auto;min-height:0;padding:104px 16px 52px;background:radial-gradient(ellipse at 15% 15%,#fff2f1,transparent 64%),linear-gradient(155deg,#ffd4e2,#ffccdd 62%,#fff5f6)}
+  header canvas{opacity:.55}
+  header nav a{display:flex;align-items:center;min-height:44px}
+  header nav .linkedin{padding-block:0;min-height:38px}
+  header>div{width:100%}
+  header button{bottom:14px;right:4%;background:#fff5f663;border:0}
+  header button::before{width:4px;height:12px;border-inline-width:3px}
+  h1{font-size:clamp(48px,14.5vw,78px);margin:22px 0;line-height:.94}
+  small{font-size:10px;letter-spacing:.12em;color:#70334c}
+  header p{margin-bottom:19px;width:min(96%,300px);font-size:16px}
+  .cta{padding:14px 22px;background:#fffaf9;box-shadow:0 3px 12px #7420300d}
+  main{grid-template-columns:1fr;gap:0;padding:4px 0 0;width:min(88%,540px)}
+  main a{display:grid;grid-template-columns:1fr clamp(64px,19vw,90px);column-gap:20px;align-content:center;padding:22px 0}
+  main a+a{border-top:1px solid #eed8de}
+  .art{grid-area:1/2/3/3;align-self:center;border-radius:50%;aspect-ratio:1;opacity:.82;filter:saturate(.68)}
+  .art:before{background-size:173% auto}
+  main h2{font-size:33px;margin:0 0 4px}
+  main h2:after{content:' →';font:18px Arial;color:#98526c;vertical-align:middle}
+  main p{font-size:15px;line-height:1.45;color:#60434f}
+  footer{width:min(88%,540px);padding:28px 0 36px}
+}
+@media(max-width:355px){small{letter-spacing:.055em}main a{column-gap:12px}header{padding-top:92px}}
 </style></head><body>
 <header><canvas aria-hidden="true" hidden></canvas><nav><a class="mark" href="/" aria-label="Home">PJ</a><a href="/work/">Work</a><a href="/lab/">Lab</a><a href="/writing/">Writing</a><a href="/about">About</a><a class="linkedin" href="/contact">Let’s talk</a></nav>
 <div><small>Director of Product Management · Visa</small>
