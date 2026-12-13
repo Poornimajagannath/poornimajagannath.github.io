@@ -43,23 +43,31 @@ p{line-height:1.5;margin:0 auto 24px;max-width:420px;text-wrap:balance}
 main,footer{margin:auto;width:min(90%,1120px)}
 main{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:60px 0}
 main a{display:block}
-.art{display:block;aspect-ratio:1.7;border-radius:80px 80px 4px 4px;background:url(/assets/rose-arch.webp) 0% 50%/260% auto;transition:background-size .5s}
-main a:nth-child(2) .art{background-position:100% 85%}
-main a:last-child .art{background-position:96% 12%}
-main a:hover .art{background-size:275%}
+.art{display:block;aspect-ratio:1.71;border-radius:80px 80px 4px 4px;overflow:hidden}
+.art:before{content:"";display:block;height:100%;background:url(/assets/portfolio-scenes.webp) center .35%/100% auto no-repeat;transition:transform .55s ease}
+main a:nth-child(2) .art:before{background-position:center 50%}
+main a:last-child .art:before{background-position:center 99.65%}
+main a:is(:hover,:focus-visible) .art:before{transform:scale(1.035)}
+header canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+header>div{position:relative}
+header button{position:absolute;bottom:18px;right:3.5%;height:44px;width:44px;border:1px solid #fff9;background:#fff5f6c9;color:#301620;border-radius:50%;font:600 15px Arial;cursor:pointer}
+header button::before{content:"";display:block;margin:auto;width:5px;height:14px;border-inline:4px solid currentColor}
+header button.paused::before{width:0;height:0;border:8px solid transparent;border-left:13px solid currentColor;border-right:0;transform:translateX(1px)}
+header button:hover{background:white}
+@media(prefers-reduced-motion:reduce){header canvas,header button{display:none}main a:is(:hover,:focus-visible) .art:before{transform:none}}
 h2{font:italic 46px Georgia;margin:18px 0 8px;letter-spacing:-.05em}
 main p,footer p{width:auto;margin:0;line-height:1.6;text-wrap:pretty}
 footer{border-top:1px solid #dfc3cb;padding:30px 0 50px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 footer a{text-decoration:underline;text-underline-offset:4px}footer a:first-child{margin-right:auto}
 @media(max-width:760px){main{grid-template-columns:1fr;gap:36px;padding:36px 0}nav{gap:12px;font-size:13px;padding:18px 4%}.linkedin{padding:10px}.mark{font-size:32px}footer{font-size:14px;gap:12px}}
 @media(max-width:375px){nav{gap:8px;font-size:12px}.linkedin{padding:8px}.mark{font-size:27px}}
-@media(prefers-reduced-motion:reduce){.art{transition:none}}
+@media(prefers-reduced-motion:reduce){.art:before{transition:none}}
 </style></head><body>
-<header><nav><a class="mark" href="/" aria-label="Home">PJ</a><a href="/work/">Work</a><a href="/lab/">Lab</a><a href="/writing/">Writing</a><a href="/about">About</a><a class="linkedin" href="/contact">Let’s talk</a></nav>
+<header><canvas aria-hidden="true" hidden></canvas><nav><a class="mark" href="/" aria-label="Home">PJ</a><a href="/work/">Work</a><a href="/lab/">Lab</a><a href="/writing/">Writing</a><a href="/about">About</a><a class="linkedin" href="/contact">Let’s talk</a></nav>
 <div><small>Director of Product Management · Visa</small>
 <h1><em>Poornima</em> Jagannath</h1>
 <p>I build platforms for developers and their AI agents.</p>
-<a class="cta" href="/work/">Explore my work →</a></div></header>
+<a class="cta" href="/work/">Explore my work →</a></div><button hidden type="button" aria-label="Pause banner animation"></button></header>
 <main>
 <a href="/work/"><span class="art"></span><h2>Work</h2><p>Three decisions behind a payments platform.</p></a>
 <a href="/lab/"><span class="art"></span><h2>Lab</h2><p>Can you authorize a payment from a single guide?</p></a>
@@ -71,4 +79,4 @@ const moved = {'#lab':'/lab/','#projects':'/lab/#daily-learning-cards','#writing
 if(Object.hasOwn(moved,location.hash)) location.replace(moved[location.hash]);
 </script>
 <script is:inline src="/assets/posthog-config.js"></script><script is:inline src="/assets/posthog-loader.js"></script>
-<script is:inline src="/assets/portfolio-events.js"></script></body></html>
+<script is:inline src="/assets/portfolio-events.js"></script><script is:inline src="/assets/garden.js"></script></body></html>
