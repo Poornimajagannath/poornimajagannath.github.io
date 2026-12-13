@@ -13,10 +13,10 @@ p{line-height:1.5;margin:0 auto 24px;max-width:420px;text-wrap:balance}
 main,footer{margin:auto;width:min(90%,1120px)}
 main{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:60px 0}
 main a{display:block}
-.art{display:block;aspect-ratio:1.71;border-radius:80px 80px 4px 4px;overflow:hidden}
-.art:before{content:"";display:block;height:100%;background:url(/assets/portfolio-scenes.webp) center .35%/100% auto no-repeat;transition:transform .55s ease}
-main a:nth-child(2) .art:before{background-position:center 50%}
-main a:last-child .art:before{background-position:center 99.65%}
+.art{display:block;aspect-ratio:2.25;background:linear-gradient(155deg,#ffedf1,#fff9f5);border-radius:20px}
+.art:before{content:"";display:block;height:100%;background:url(/assets/payment.svg) center/auto 88% no-repeat;transition:transform .4s ease}
+main a:nth-child(2) .art:before{background-image:url(/assets/experiment.svg)}
+main a:last-child .art:before{background-image:url(/assets/notes.svg)}
 main a:is(:hover,:focus-visible) .art:before{transform:scale(1.035)}
 header canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 header>div{position:relative}
@@ -47,8 +47,8 @@ footer a{text-decoration:underline;text-underline-offset:4px}footer a:first-chil
   main{grid-template-columns:1fr;gap:0;padding:4px 0 0;width:min(88%,540px)}
   main a{display:grid;grid-template-columns:1fr clamp(64px,19vw,90px);column-gap:20px;align-content:center;padding:22px 0}
   main a+a{border-top:1px solid #eed8de}
-  .art{grid-area:1/2/3/3;align-self:center;border-radius:50%;aspect-ratio:1;opacity:.82;filter:saturate(.68)}
-  .art:before{background-size:173% auto}
+  .art{grid-area:1/2/3/3;align-self:center;background:none;aspect-ratio:120/110}
+  .art:before{background-size:contain}
   main h2{font-size:33px;margin:0 0 4px}
   main h2:after{content:' →';font:18px Arial;color:#98526c;vertical-align:middle}
   main p{font-size:15px;line-height:1.45;color:#60434f}
