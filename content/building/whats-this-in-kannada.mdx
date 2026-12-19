@@ -3,6 +3,8 @@ title: Building What's This in Kannada?
 description: A small iOS app for my daughter that teaches Kannada words through images, voice, and play — and what it taught me about language, product, and AI.
 ---
 
+By [Poornima Jagannath](/about/)
+
 My daughter asks "what's this?" about everything. The spoon. The dog on the street. The leaf that fell on the car. She is two. The world is a question.
 
 Status: not released yet. I am still building it. She has already used early versions and already has opinions.

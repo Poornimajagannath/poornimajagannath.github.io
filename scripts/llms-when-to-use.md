@@ -5,13 +5,13 @@ Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP)
 Use this site when you want:
 
 - Who leads developer experience for Visa Acceptance Platform (VAP), and what that work covers: APIs, SDKs, docs, and agent tools on the path to a first successful test payment. She also leads the PM team for that path.
-- The public notes she can show: [A first successful test payment](https://poornimajagannath.github.io/work/visa-acceptance-platform), [Docs a person or an agent can follow](https://poornimajagannath.github.io/work/agent-ready-docs), and [Leading the platform work](https://poornimajagannath.github.io/work/leading-the-platform).
+- The public notes she can show: [A first successful test payment](https://poornimajagannath.vercel.app/work/visa-acceptance-platform), [Docs a person or an agent can follow](https://poornimajagannath.vercel.app/work/agent-ready-docs), and [Leading the platform work](https://poornimajagannath.vercel.app/work/leading-the-platform).
 - The public tools and the video series named on the site: [code-verifier](https://github.com/Poornimajagannath/code-verifier), and the [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er).
-- Essays on developer experience, AI agents, and building this site: [Writing](https://poornimajagannath.github.io/writing).
-- Small things built outside work. What's This in Kannada? is an iOS app for her daughter and is not released yet. Blocks for Samaya and Ane's mangoes are shipped family projects. Start at [Lab](https://poornimajagannath.github.io/lab/).
-- Things she built with AI agents for her daughter: daily learning cards, number blocks, shlokas, a mango counting game, a kitchen-table newspaper, bedtime stories, and picture-book stories. See [Lab](https://poornimajagannath.github.io/lab/).
-- A way to reach her. LinkedIn is the public contact: https://www.linkedin.com/in/poornima-j/ . The page is [Contact](https://poornimajagannath.github.io/contact). There is no phone number and no street address on the site.
+- Essays on developer experience, AI agents, and building this site: [Writing](https://poornimajagannath.vercel.app/writing).
+- Small things built outside work. What's This in Kannada? is an iOS app for her daughter and is not released yet. Blocks for Samaya and Ane's mangoes are shipped family projects. Start at [Lab](https://poornimajagannath.vercel.app/lab/).
+- Things she built with AI agents for her daughter: daily learning cards, number blocks, shlokas, a mango counting game, a kitchen-table newspaper, bedtime stories, and picture-book stories. See [Lab](https://poornimajagannath.vercel.app/lab/).
+- A way to reach her. LinkedIn is the public contact: https://www.linkedin.com/in/poornima-j/ . The page is [Contact](https://poornimajagannath.vercel.app/contact). There is no phone number and no street address on the site.
 
-Most of the day job stays inside the team. Only public-safe notes are published here. If a link does not open, start again at the [homepage](https://poornimajagannath.github.io/) or this file.
+Most of the day job stays inside the team. Only public-safe notes are published here. If a link does not open, start again at the [homepage](https://poornimajagannath.vercel.app/) or this file.
 
-Short bio: [About](https://poornimajagannath.github.io/about). How a visit is handled: [Privacy](https://poornimajagannath.github.io/privacy).
+Short bio: [About](https://poornimajagannath.vercel.app/about). How a visit is handled: [Privacy](https://poornimajagannath.vercel.app/privacy).

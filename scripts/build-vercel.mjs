@@ -246,14 +246,7 @@ export function buildVercelSite({
     if (!TEXT_EXT.has(extname(file))) continue;
     const text = readFileSync(file, "utf8");
     if (!text.includes(GITHUB_PAGES_URL)) continue;
-    // Keep one identity across both hosts. Markdown endpoints still use the mirror.
-    if (file === join(outDir, "sitemap.xml")) continue;
-    const mirror = rewriteSiteUrls(text, sitePaths, siteUrl);
-    const output = file.endsWith(".html") && !file.endsWith("404.html")
-      ? mirror.replace(/<link rel="canonical"[^>]*>|<meta property="og:url"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g,
-          tag => tag.replaceAll(siteUrl, GITHUB_PAGES_URL))
-      : mirror;
-    writeFileSync(file, output);
+    writeFileSync(file, rewriteSiteUrls(text, sitePaths, siteUrl));
   }
 
   writeFileSync(join(outDir, "404.md"), build404Markdown(outDir, siteUrl));
