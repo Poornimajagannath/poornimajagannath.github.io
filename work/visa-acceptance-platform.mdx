@@ -3,6 +3,8 @@ title: Building a developer platform at scale
 description: The first time a payment goes through in a sandbox, a developer has evidence that several choices worked together.
 ---
 
+By [Poornima Jagannath](/about/)
+
 ## Where developers lost the thread
 
 A partner could find the right API and still have questions. Which SDK matches this example? Where do I get test credentials? How do I know the response means the authorization succeeded?

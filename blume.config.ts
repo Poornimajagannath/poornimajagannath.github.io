@@ -29,6 +29,7 @@ export default defineConfig({
       { label: "Writing", path: "/writing" },
       { label: "Lab", path: "/lab" },
       { label: "About", path: "/about" },
+      { label: "Speaking", path: "/speaking" },
       { label: "Contact", path: "/contact" },
     ],
     repo: false,
@@ -67,7 +68,7 @@ export default defineConfig({
 
   deployment: {
     output: "static",
-    site: "https://poornimajagannath.github.io",
+    site: "https://poornimajagannath.vercel.app",
   },
 
   github: {

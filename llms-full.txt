@@ -3,7 +3,7 @@
 > Poornima Jagannath leads developer experience for Visa Acceptance Platform (VAP). Selected work, essays, and small things built outside work.
 
 # About me
-Source: https://poornimajagannath.github.io/about
+Source: https://poornimajagannath.vercel.app/about
 
 Kannada is the language I think in when I’m tired. It’s also the language I’m trying to pass on to my daughter. Sometimes that means singing the same song again. Sometimes it means learning enough about iOS to make her a little app.
 
@@ -27,7 +27,9 @@ I like a draft that someone can disagree with. A rough guide, a diagram or a wor
 ---
 
 # Building What's This in Kannada?
-Source: https://poornimajagannath.github.io/building/whats-this-in-kannada
+Source: https://poornimajagannath.vercel.app/building/whats-this-in-kannada
+
+By [Poornima Jagannath](/about/)
 
 My daughter asks "what's this?" about everything. The spoon. The dog on the street. The leaf that fell on the car. She is two. The world is a question.
 
@@ -58,9 +60,13 @@ The app is not out yet. I am still building it. There are words to add, edges to
 ---
 
 # Let’s talk
-Source: https://poornimajagannath.github.io/contact
+Source: https://poornimajagannath.vercel.app/contact
 
 [Message me on LinkedIn](https://www.linkedin.com/in/poornima-j/)
+
+## About a speaking invitation
+
+See [session topics and the series I hosted](/speaking/). Please include the event date, format and audience.
 
 ## About a role
 
@@ -75,7 +81,7 @@ Send the link and the part you’re wrestling with. A concrete example of where 
 ---
 
 # Lab
-Source: https://poornimajagannath.github.io/lab
+Source: https://poornimajagannath.vercel.app/lab
 
 ## Code Verifier
 
@@ -129,7 +135,7 @@ I make picture-book stories for my daughter with AI, and each story has matching
 ---
 
 # Privacy
-Source: https://poornimajagannath.github.io/privacy
+Source: https://poornimajagannath.vercel.app/privacy
 
 This is my personal site. The pages are static files: selected work, essays, small projects, and how to reach me. There is no account to create and no contact form to fill in.
 
@@ -159,8 +165,35 @@ Questions about this page can go through LinkedIn, the same way as any other not
 
 ---
 
+# Speaking
+Source: https://poornimajagannath.vercel.app/speaking
+
+**Poornima Jagannath · Director of Product Management, Visa**
+
+I lead the product team behind developer experience at Visa Acceptance Platform. We work on payment APIs, SDKs, documentation and tools for AI agents.
+
+## Watch the series
+
+I hosted the [Cybersource Developer Education Series](https://www.youtube.com/playlist?list=PL9qINLsWlhs2fzbdsdEBTMNgasNhbG4er) on payments and the Developer Center.
+
+## Session topics
+
+### What gets in the way of a first test payment?
+
+Follow a developer from the guide to a [first successful test payment](/work/visa-acceptance-platform/). When a request fails, how do you decide whether to change the guide, the credentials flow or the error message?
+
+### Can an AI agent follow your documentation?
+
+[Give an agent a payment guide](/work/agent-ready-docs/) and ask it to write code. What happens when you run that code, and how do you trace a failure back to a missing instruction?
+
+## Invite me
+
+[Message me on LinkedIn](https://www.linkedin.com/in/poornima-j/) with the date, audience, format and a question you’d like to explore. For other inquiries, see [Contact](/contact/).
+
+---
+
 # Selected work
-Source: https://poornimajagannath.github.io/work
+Source: https://poornimajagannath.vercel.app/work
 
 ## [Building a developer platform at scale](/work/visa-acceptance-platform/)
 
@@ -177,7 +210,9 @@ When a developer gets stuck, should we change the guide, the credentials flow or
 ---
 
 # Preparing payment APIs for AI agents
-Source: https://poornimajagannath.github.io/work/agent-ready-docs
+Source: https://poornimajagannath.vercel.app/work/agent-ready-docs
+
+By [Poornima Jagannath](/about/)
 
 ## Moving the reference into the editor
 
@@ -196,7 +231,9 @@ The difference matters in payments. A syntactically correct request can still au
 ---
 
 # Leading a platform product team
-Source: https://poornimajagannath.github.io/work/leading-the-platform
+Source: https://poornimajagannath.vercel.app/work/leading-the-platform
+
+By [Poornima Jagannath](/about/)
 
 ## Choosing what to own
 
@@ -219,7 +256,9 @@ I set the direction and the standards for customer discovery, reporting and esca
 ---
 
 # Building a developer platform at scale
-Source: https://poornimajagannath.github.io/work/visa-acceptance-platform
+Source: https://poornimajagannath.vercel.app/work/visa-acceptance-platform
+
+By [Poornima Jagannath](/about/)
 
 ## Where developers lost the thread
 
@@ -244,7 +283,9 @@ Developers could explore an operation in a live console, try a request with test
 ---
 
 # Writing
-Source: https://poornimajagannath.github.io/writing
+Source: https://poornimajagannath.vercel.app/writing
+
+By [Poornima Jagannath](/about/)
 
 ## Developer platforms
 
@@ -263,7 +304,9 @@ Source: https://poornimajagannath.github.io/writing
 ---
 
 # How this site came together
-Source: https://poornimajagannath.github.io/writing/building-this-site-in-the-ai-era
+Source: https://poornimajagannath.vercel.app/writing/building-this-site-in-the-ai-era
+
+By [Poornima Jagannath](/about/)
 
 Not a resume dump. Not a perfect brand system. Just a place that felt like me. Somewhere I could publish when my mind was clear, not only when I happened to be at a desk.
 
@@ -304,7 +347,9 @@ Thank you for being here.
 ---
 
 # Buying back time with AI agents
-Source: https://poornimajagannath.github.io/writing/buying-back-time-with-ai-agents
+Source: https://poornimajagannath.vercel.app/writing/buying-back-time-with-ai-agents
+
+By [Poornima Jagannath](/about/)
 
 It started with a simple question. Where am I losing time, and what would I do with that time if I got it back?
 

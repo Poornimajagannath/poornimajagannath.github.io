@@ -3,6 +3,8 @@ title: Preparing payment APIs for AI agents
 description: A coding assistant can write a plausible integration using the wrong version of a library. How do we give it a better starting point?
 ---
 
+By [Poornima Jagannath](/about/)
+
 ## Moving the reference into the editor
 
 When a developer reads a guide, they can switch tabs to check an SDK method. An assistant working inside an editor needs its own way to look up current information.

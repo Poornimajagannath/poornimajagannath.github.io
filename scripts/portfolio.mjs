@@ -1,10 +1,24 @@
+import {execFileSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
 import {showcase} from "./work-showcase.mjs";
 import {readFileSync as read, writeFileSync as write} from 'node:fs';
 import {join} from 'node:path';
 
+function lastModified(url) {
+  const repo = join(import.meta.dirname, '..');
+  const route = new URL(url).pathname.slice(1, -1);
+  const index = `content/${route}/index.mdx`;
+  const source = !route ? 'pages/index.astro' :
+    existsSync(join(repo, index)) ? index : `content/${route}.mdx`;
+  const date = execFileSync('git', ['log', '-1', '--format=%cs', '--', source],
+    {cwd: repo, encoding: 'utf8'}).trim();
+  if (!date) throw Error('No Git history for ' + source);
+  return date;
+}
+
 export function renderPortfolio(root) {
   cleanIndexes(root);
-  const base='https://poornimajagannath.github.io/';
+  const base='https://poornimajagannath.vercel.app/';
   const name='Poornima Jagannath';
   const home=read(join(root,'index.html'),'utf8');
   const nav=home.match(/<nav\b[^>]*>[\s\S]*?<\/nav>/)[0].replace('href="#"','href="/"').replace('href="#work"','href="/work/"');
@@ -19,6 +33,8 @@ export function renderPortfolio(root) {
 <link rel="canonical" href="${base}${to.split('#')[0]}"><meta http-equiv="refresh" content="0;url=/${to}"></head>
 <body><a href="/${to}">Continue to ${to.split('/')[0]}</a></body></html>`);
   }
+  xml = xml.replace(/<loc>([^<]+)<\/loc>/g,
+    (loc, url) => `${loc}<lastmod>${lastModified(url)}</lastmod>`);
   write(map,xml.replace(/^ +$/gm,''));
   for(const [,url] of xml.matchAll(/<loc>([^<]+)<\/loc>/g)){
     const path=new URL(url).pathname.slice(1);

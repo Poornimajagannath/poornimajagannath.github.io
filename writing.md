@@ -3,6 +3,8 @@ title: Writing
 description: Field notes on the tools I use, the things I build and the questions I bring home.
 ---
 
+By [Poornima Jagannath](/about/)
+
 ## Developer platforms
 
 [Testing a guide with an AI agent](/work/agent-ready-docs/) · From the case studies, a practical way to catch missing instructions.
