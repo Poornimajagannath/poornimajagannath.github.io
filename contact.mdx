@@ -5,6 +5,10 @@ description: The easiest way to reach me is LinkedIn.
 
 [Message me on LinkedIn](https://www.linkedin.com/in/poornima-j/)
 
+## About a speaking invitation
+
+See [session topics and the series I hosted](/speaking/). Please include the event date, format and audience.
+
 ## About a role
 
 Tell me what the team owns, who uses the platform and which decision you’d want a new leader to tackle first. I’m especially interested in the moment a developer moves from evaluating a platform to trusting it with a real application.

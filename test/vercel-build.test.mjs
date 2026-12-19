@@ -132,19 +132,14 @@ test("built Vercel links do not 404 and project links stay put", async () => {
   for (const file of walkOut(outDir)) {
     if (!textExt.has(file.slice(file.lastIndexOf(".")))) continue;
     const text = readFileSync(file, "utf8");
-    const isSitemap = file === join(outDir, "sitemap.xml");
-    const identity = /<link rel="canonical"[^>]*>|<meta property="og:url"[^>]*>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g;
-    const content = isSitemap ? "" : text.replace(identity, "");
-    for (const link of linksIn(text)) {
-      if (link.startsWith(GITHUB_PAGES_URL) && !linksIn(content).has(link)) {
-        assert.ok(outputHas(new URL(link).pathname), link);
-      } else links.add(link);
-    }
+    assert.doesNotMatch(text, /github\.com\/Poornimajagannath\/docs-evals/i, file);
+    for (const link of linksIn(text)) links.add(link);
   }
 
   const missing = [];
   const external = [];
   for (const link of links) {
+    if (link === DEFAULT_SITE_URL + "/{route}.md") continue; // Manifest template, checked separately.
     let host = "";
     let path = link;
     if (link.startsWith("http")) {
@@ -208,13 +203,47 @@ test("built Vercel links do not 404 and project links stay put", async () => {
   );
 });
 
-test("Vercel keeps the GitHub Pages canonical and author on every portfolio page", () => {
-  const sitemap = readFileSync(join(outDir, "sitemap.xml"), "utf8");
-  assert.ok(sitemap.includes(GITHUB_PAGES_URL + "/writing/"));
-  for (const [,url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) {
-    const html = readFileSync(join(outDir,new URL(url).pathname,"index.html"),"utf8");
-    assert.ok(html.includes('<link rel="canonical" href="' + url + '">'), url);
-    assert.ok(html.includes(GITHUB_PAGES_URL + "/#poornima"), url);
-    assert.ok(html.includes("/assets/rose-arch.webp") || html.includes("/assets/reading.css"),url);
-  }
-});
+for (const [host, dir] of [["Pages", root], ["Vercel", outDir]]) {
+  const read = file => readFileSync(join(dir, file), "utf8");
+  test(`${host} publishes Speaking and its Markdown mirror`, () => {
+    for (const page of ["index.html", "work/index.html", "contact/index.html"]) {
+      assert.ok(read(page).includes('href="/speaking/"'), page);
+    }
+    for (const page of ["speaking/index.html", "speaking.md"]) {
+      assert.match(read(page), /Cybersource Developer Education Series/);
+      assert.doesNotMatch(read(page), /TODO/);
+    }
+    assert.ok(read("llms.txt").includes(DEFAULT_SITE_URL + "/speaking"));
+    assert.ok(config.routes.some(r => r.src === "/speaking/?" && r.has && r.dest === "/speaking.md"));
+  });
+
+  test(`${host} uses the Vercel canonical, dated sitemap and shared author`, () => {
+    const sitemap = read("sitemap.xml");
+    assert.ok(sitemap.includes(DEFAULT_SITE_URL + "/speaking/"));
+    assert.ok(sitemap.includes(DEFAULT_SITE_URL + "/writing/"));
+    assert.ok(read("robots.txt").includes("Sitemap: " + DEFAULT_SITE_URL + "/sitemap.xml"));
+    assert.equal(JSON.parse(read("agent-readability.json")).artifacts.markdown.pattern,
+      DEFAULT_SITE_URL + "/{route}.md");
+    for (const [, entry] of sitemap.matchAll(/<url>(.*?)<\/url>/gs)) {
+      assert.match(entry, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
+      const url = entry.match(/<loc>([^<]+)<\/loc>/)[1];
+      assert.equal(new URL(url).origin, DEFAULT_SITE_URL);
+      const path = new URL(url).pathname;
+      const html = read(path + "index.html");
+      assert.ok(html.includes('<link rel="canonical" href="' + url + '">'), url);
+      assert.ok(html.includes('<meta property="og:url" content="' + url + '">'), url);
+      assert.ok(html.includes("/assets/rose-arch.webp") || html.includes("/assets/reading.css"), url);
+      const data = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
+      assert.equal(data.url, url);
+      const person = path === "/" ? data : data.author;
+      assert.equal(person["@id"], DEFAULT_SITE_URL + "/#poornima");
+      if (path === "/") {
+        assert.equal(person.jobTitle, "Director of Product Management");
+        assert.deepEqual(person.worksFor, {"@type": "Organization", name: "Visa"});
+      }
+      if (path.startsWith("/writing/") || data["@type"] === "Article") {
+        assert.ok(html.includes('By <a href="/about/">Poornima Jagannath</a>'), url);
+      }
+    }
+  });
+}

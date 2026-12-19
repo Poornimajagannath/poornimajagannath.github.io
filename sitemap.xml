@@ -1,19 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://poornimajagannath.github.io/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/about/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/building/whats-this-in-kannada/</loc></url>
+  <url><loc>https://poornimajagannath.vercel.app/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/about/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/building/whats-this-in-kannada/</loc><lastmod>2026-12-18</lastmod></url>
 
 
-  <url><loc>https://poornimajagannath.github.io/contact/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/lab/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/privacy/</loc></url>
+  <url><loc>https://poornimajagannath.vercel.app/contact/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/lab/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/privacy/</loc><lastmod>2026-12-13</lastmod></url>
 
-  <url><loc>https://poornimajagannath.github.io/work/agent-ready-docs/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/work/leading-the-platform/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/work/visa-acceptance-platform/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/work/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/writing/building-this-site-in-the-ai-era/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/writing/buying-back-time-with-ai-agents/</loc></url>
-  <url><loc>https://poornimajagannath.github.io/writing/</loc></url>
+  <url><loc>https://poornimajagannath.vercel.app/speaking/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/work/agent-ready-docs/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/work/leading-the-platform/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/work/visa-acceptance-platform/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/work/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/writing/building-this-site-in-the-ai-era/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/writing/buying-back-time-with-ai-agents/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://poornimajagannath.vercel.app/writing/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

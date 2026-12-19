@@ -3,6 +3,8 @@ title: Leading a platform product team
 description: When a partner gets stuck between two products, both roadmaps can look healthy.
 ---
 
+By [Poornima Jagannath](/about/)
+
 ## Choosing what to own
 
 I lead PMs working across developer tools, APIs and authentication. An integration can touch all three before a developer has anything to show for it. A question that looks like a documentation request might actually be a missing product decision.
